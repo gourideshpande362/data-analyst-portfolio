@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_ID,Region,Category,Sub_Category,Sales,Quantity,Discount,Profit
+ORD-00001,2025-10-16,Customer_027,West,Furniture,Chairs,1417.49,4,0.0,2.64
+ORD-00002,2025-08-27,Customer_007,East,Office Supplies,Paper,26.56,4,0.0,5.09
+ORD-00003,2025-10-27,Customer_041,South,Technology,Machines,1430.16,5,0.3,222.8
+ORD-00004,2024-12-14,Customer_025,Central,Office Supplies,Binders,122.18,6,0.0,8.29
+ORD-00005,2024-12-18,Customer_097,West,Technology,Copiers,10075.98,8,0.15,-151.67
+ORD-00006,2025-07-19,Customer_018,West,Office Supplies,Labels,114.06,6,0.15,5.15
+ORD-00007,2025-11-08,Customer_072,South,Furniture,Bookcases,1382.21,4,0.3,-158.54
+ORD-00008,2025-10-12,Customer_019,East,Office Supplies,Binders,102.83,4,0.2,5.15
+ORD-00009,2025-06-30,Customer_143,East,Technology,Accessories,240.1,7,0.05,67.07
+ORD-00010,2025-12-02,Customer_069,West,Office Supplies,Paper,12.32,1,0.3,0.37
+ORD-00011,2024-08-04,Customer_118,East,Technology,Copiers,3606.0,8,0.1,830.84
+ORD-00012,2024-09-28,Customer_150,South,Furniture,Tables,2804.37,5,0.2,183.34
+ORD-00013,2025-01-05,Customer_029,East,Furniture,Tables,724.4,2,0.3,-94.8
+ORD-00014,2025-10-04,Customer_120,Central,Furniture,Furnishings,589.03,7,0.1,61.12
+ORD-00015,2025-07-20,Customer_029,Central,Furniture,Chairs,1162.81,5,0.3,54.99
+ORD-00016,2025-03-21,Customer_130,West,Furniture,Furnishings,44.43,5,0.15,6.05
+ORD-00017,2025-10-02,Customer_139,West,Office Supplies,Labels,45.62,3,0.05,11.46
+ORD-00018,2025-09-05,Customer_062,West,Office Supplies,Art,16.44,6,0.3,2.91
+ORD-00019,2024-09-03,Customer_137,East,Technology,Phones,690.95,8,0.3,-58.2
+ORD-00020,2024-05-11,Customer_109,East,Technology,Machines,4062.93,3,0.05,572.07
+ORD-00021,2025-07-06,Customer_113,South,Technology,Accessories,731.51,7,0.2,91.41
+ORD-00022,2024-05-03,Customer_057,West,Furniture,Tables,144.45,1,0.15,10.64
+ORD-00023,2024-03-13,Customer_132,East,Technology,Phones,160.59,1,0.3,-0.94
+ORD-00024,2024-10-12,Customer_147,South,Technology,Machines,959.84,3,0.2,202.19
+ORD-00025,2024-09-05,Customer_109,South,Office Supplies,Art,19.12,2,0.2,1.9
+ORD-00026,2025-04-23,Customer_087,West,Technology,Phones,1116.58,2,0.0,134.87
+ORD-00027,2024-09-11,Customer_119,East,Furniture,Tables,1453.42,3,0.1,-29.0
+ORD-00028,2024-03-18,Customer_061,East,Office Supplies,Labels,4.25,1,0.0,1.35
+ORD-00029,2025-02-20,Customer_001,South,Office Supplies,Art,91.32,7,0.0,8.16
+ORD-00030,2024-09-28,Customer_056,West,Office Supplies,Storage,915.25,8,0.0,88.75
+ORD-00031,2025-08-16,Customer_129,East,Technology,Phones,613.5,1,0.0,107.52
+ORD-00032,2024-02-28,Customer_061,South,Technology,Phones,1172.99,2,0.15,-37.67
+ORD-00033,2024-05-02,Customer_150,Central,Technology,Accessories,91.44,1,0.15,-2.55
+ORD-00034,2024-09-24,Customer_077,South,Furniture,Bookcases,1208.44,7,0.0,195.17
+ORD-00035,2024-11-19,Customer_130,Central,Furniture,Chairs,499.13,2,0.0,60.54
+ORD-00036,2024-05-15,Customer_140,Central,Office Supplies,Paper,304.15,6,0.05,21.24
+ORD-00037,2025-09-18,Customer_035,Central,Technology,Phones,2216.88,5,0.2,-86.29
+ORD-00038,2024-04-28,Customer_068,South,Furniture,Tables,1063.78,4,0.2,-7.59
+ORD-00039,2024-09-14,Customer_034,Central,Furniture,Chairs,1573.43,5,0.0,-61.26
+ORD-00040,2024-06-14,Customer_020,East,Technology,Machines,5190.5,7,0.15,-257.44
+ORD-00041,2025-07-12,Customer_079,Central,Furniture,Bookcases,865.29,3,0.1,-31.81
+ORD-00042,2024-02-10,Customer_105,East,Office Supplies,Binders,106.09,2,0.05,27.22
+ORD-00043,2024-08-30,Customer_086,South,Furniture,Tables,807.5,1,0.0,146.13
+ORD-00044,2025-11-16,Customer_121,East,Technology,Accessories,97.0,2,0.1,21.99
+ORD-00045,2024-07-23,Customer_050,South,Office Supplies,Storage,346.88,4,0.0,16.34
+ORD-00046,2024-12-02,Customer_103,Central,Office Supplies,Paper,276.35,5,0.05,59.4
+ORD-00047,2024-01-29,Customer_112,Central,Furniture,Bookcases,733.92,5,0.0,-5.49
+ORD-00048,2024-11-17,Customer_049,Central,Office Supplies,Labels,44.35,2,0.1,12.19
+ORD-00049,2024-02-15,Customer_085,Central,Technology,Machines,389.0,4,0.05,43.52
+ORD-00050,2025-11-10,Customer_076,East,Furniture,Bookcases,1915.62,7,0.05,121.11
+ORD-00051,2024-07-15,Customer_104,West,Office Supplies,Art,88.83,3,0.15,14.06
+ORD-00052,2024-11-07,Customer_055,South,Office Supplies,Binders,198.03,6,0.1,27.24
+ORD-00053,2024-06-22,Customer_061,Central,Technology,Phones,1620.01,6,0.0,397.76
+ORD-00054,2024-08-18,Customer_019,South,Furniture,Tables,500.59,4,0.1,54.26
+ORD-00055,2025-02-28,Customer_038,West,Technology,Accessories,828.8,7,0.1,70.36
+ORD-00056,2024-04-19,Customer_032,South,Office Supplies,Binders,138.94,8,0.0,28.79
+ORD-00057,2024-05-16,Customer_130,South,Office Supplies,Labels,103.83,6,0.3,21.02
+ORD-00058,2025-07-15,Customer_064,Central,Office Supplies,Binders,435.73,8,0.1,36.06
+ORD-00059,2025-06-17,Customer_070,Central,Office Supplies,Binders,39.79,2,0.2,2.22
+ORD-00060,2024-11-23,Customer_055,West,Technology,Phones,584.63,4,0.1,101.25
+ORD-00061,2025-02-28,Customer_108,South,Office Supplies,Storage,997.6,7,0.0,101.81
+ORD-00062,2025-08-21,Customer_091,Central,Technology,Phones,4372.08,7,0.1,-145.29
+ORD-00063,2025-02-03,Customer_112,South,Office Supplies,Labels,69.09,4,0.1,4.89
+ORD-00064,2024-01-30,Customer_120,East,Office Supplies,Storage,964.24,7,0.2,18.82
+ORD-00065,2025-09-29,Customer_035,South,Technology,Phones,731.13,1,0.0,140.98
+ORD-00066,2024-07-05,Customer_098,Central,Furniture,Bookcases,838.85,4,0.1,19.34
+ORD-00067,2025-03-07,Customer_018,West,Office Supplies,Paper,29.32,1,0.05,2.63
+ORD-00068,2024-02-01,Customer_030,East,Furniture,Tables,2323.8,3,0.0,-4.96
+ORD-00069,2025-04-21,Customer_030,East,Technology,Copiers,3609.22,3,0.15,468.02
+ORD-00070,2024-11-14,Customer_051,West,Furniture,Chairs,2669.24,7,0.1,553.71
+ORD-00071,2025-08-29,Customer_031,West,Technology,Accessories,89.34,5,0.3,8.96
+ORD-00072,2024-12-21,Customer_004,South,Technology,Machines,1744.42,2,0.15,247.29
+ORD-00073,2025-05-16,Customer_046,Central,Furniture,Furnishings,924.87,8,0.2,-59.29
+ORD-00074,2025-09-22,Customer_023,Central,Technology,Machines,3566.41,5,0.05,848.86
+ORD-00075,2025-04-06,Customer_084,East,Furniture,Furnishings,597.03,7,0.05,-29.19
+ORD-00076,2025-05-14,Customer_071,West,Furniture,Bookcases,2354.49,6,0.05,486.43
+ORD-00077,2025-06-13,Customer_062,South,Furniture,Chairs,1066.6,7,0.1,97.65
+ORD-00078,2025-10-23,Customer_104,East,Technology,Machines,727.44,1,0.0,64.21
+ORD-00079,2024-11-09,Customer_141,Central,Technology,Copiers,5026.75,6,0.1,1327.01
+ORD-00080,2024-12-26,Customer_050,Central,Technology,Machines,2396.41,5,0.0,86.74
+ORD-00081,2024-05-02,Customer_135,Central,Technology,Accessories,311.18,8,0.05,62.2
+ORD-00082,2024-04-12,Customer_137,East,Furniture,Bookcases,478.28,3,0.05,-25.47
+ORD-00083,2024-10-07,Customer_126,West,Furniture,Chairs,683.38,3,0.2,102.87
+ORD-00084,2024-01-13,Customer_014,Central,Technology,Copiers,7026.24,8,0.05,265.66
+ORD-00085,2025-05-04,Customer_014,East,Furniture,Chairs,388.04,2,0.15,37.38
+ORD-00086,2024-06-01,Customer_107,East,Technology,Copiers,1162.19,4,0.0,194.58
+ORD-00087,2025-06-19,Customer_110,Central,Office Supplies,Art,159.95,5,0.3,17.84
+ORD-00088,2025-08-05,Customer_055,Central,Technology,Phones,715.58,2,0.3,-30.53
+ORD-00089,2025-11-07,Customer_116,South,Furniture,Tables,614.19,2,0.0,-24.07
+ORD-00090,2024-10-25,Customer_019,East,Furniture,Tables,1378.89,5,0.2,203.91
+ORD-00091,2024-09-27,Customer_069,East,Technology,Accessories,259.6,4,0.2,-6.57
+ORD-00092,2024-03-14,Customer_078,South,Furniture,Tables,3322.13,5,0.1,-125.22
+ORD-00093,2024-10-05,Customer_065,West,Technology,Machines,641.58,1,0.1,118.92
+ORD-00094,2024-04-03,Customer_045,South,Furniture,Chairs,1911.83,5,0.15,-153.77
+ORD-00095,2025-06-15,Customer_126,West,Technology,Machines,3525.38,3,0.15,275.92
+ORD-00096,2025-04-26,Customer_106,South,Office Supplies,Art,26.13,2,0.3,-0.44
+ORD-00097,2024-10-22,Customer_065,Central,Technology,Machines,1115.09,1,0.1,-9.57
+ORD-00098,2024-04-28,Customer_119,South,Office Supplies,Labels,16.78,1,0.2,3.87
+ORD-00099,2024-02-25,Customer_014,East,Furniture,Bookcases,2161.49,8,0.2,48.88
+ORD-00100,2024-09-30,Customer_008,East,Technology,Accessories,1072.38,8,0.2,80.87
+ORD-00101,2025-12-27,Customer_030,South,Furniture,Bookcases,2148.03,7,0.0,58.88
+ORD-00102,2024-04-30,Customer_107,South,Technology,Accessories,398.31,5,0.15,63.38
+ORD-00103,2025-04-28,Customer_131,East,Furniture,Furnishings,610.24,7,0.0,144.36
+ORD-00104,2024-03-12,Customer_077,South,Office Supplies,Art,66.41,5,0.3,-4.27
+ORD-00105,2024-06-01,Customer_097,South,Office Supplies,Labels,67.01,6,0.15,14.5
+ORD-00106,2024-11-25,Customer_012,Central,Furniture,Tables,1584.81,4,0.3,138.93
+ORD-00107,2025-04-29,Customer_033,Central,Technology,Machines,1729.38,3,0.1,440.04
+ORD-00108,2024-04-12,Customer_105,East,Office Supplies,Paper,271.42,8,0.0,69.68
+ORD-00109,2024-03-17,Customer_085,South,Office Supplies,Storage,529.55,7,0.2,-3.13
+ORD-00110,2024-11-20,Customer_074,East,Technology,Machines,1123.14,1,0.15,-35.91
+ORD-00111,2024-04-02,Customer_077,West,Office Supplies,Paper,84.28,2,0.1,4.63
+ORD-00112,2024-02-17,Customer_136,South,Office Supplies,Paper,114.13,6,0.1,5.55
+ORD-00113,2025-08-02,Customer_062,South,Technology,Accessories,63.3,2,0.15,13.21
+ORD-00114,2025-08-20,Customer_003,South,Furniture,Tables,2158.64,5,0.1,3.45
+ORD-00115,2024-10-21,Customer_109,Central,Technology,Accessories,105.59,6,0.15,3.93
+ORD-00116,2025-04-12,Customer_147,Central,Office Supplies,Binders,639.62,8,0.0,71.1
+ORD-00117,2025-08-11,Customer_013,South,Office Supplies,Storage,134.04,7,0.05,3.34
+ORD-00118,2024-10-20,Customer_036,West,Furniture,Bookcases,558.18,4,0.15,-9.66
+ORD-00119,2025-10-04,Customer_034,West,Technology,Phones,2308.88,8,0.0,401.45
+ORD-00120,2024-10-29,Customer_094,Central,Office Supplies,Art,23.64,3,0.3,2.29
+ORD-00121,2024-06-17,Customer_030,South,Office Supplies,Art,193.87,5,0.2,44.81
+ORD-00122,2024-03-18,Customer_094,West,Furniture,Tables,3875.46,7,0.3,373.5
+ORD-00123,2025-02-08,Customer_068,South,Furniture,Bookcases,2285.52,8,0.05,329.91
+ORD-00124,2025-10-15,Customer_144,Central,Office Supplies,Paper,336.93,8,0.0,76.1
+ORD-00125,2025-09-16,Customer_105,West,Furniture,Chairs,2016.64,8,0.2,-39.01
+ORD-00126,2024-05-23,Customer_138,East,Furniture,Chairs,1540.92,8,0.0,-16.71
+ORD-00127,2025-02-01,Customer_040,South,Office Supplies,Storage,1026.76,7,0.15,215.81
+ORD-00128,2025-11-01,Customer_056,South,Furniture,Furnishings,480.96,5,0.0,80.36
+ORD-00129,2025-03-31,Customer_092,West,Furniture,Bookcases,574.88,6,0.15,102.33
+ORD-00130,2025-02-11,Customer_006,West,Office Supplies,Binders,620.67,8,0.0,148.24
+ORD-00131,2024-12-07,Customer_142,East,Furniture,Tables,2935.37,4,0.0,613.33
+ORD-00132,2025-08-23,Customer_001,Central,Furniture,Tables,790.18,3,0.3,98.9
+ORD-00133,2024-05-28,Customer_034,West,Furniture,Bookcases,661.38,2,0.2,99.16
+ORD-00134,2025-01-01,Customer_108,West,Furniture,Bookcases,383.93,5,0.0,-0.76
+ORD-00135,2024-03-06,Customer_012,Central,Office Supplies,Art,71.22,2,0.1,11.12
+ORD-00136,2025-04-14,Customer_028,South,Technology,Phones,588.06,8,0.3,9.11
+ORD-00137,2025-12-30,Customer_033,Central,Office Supplies,Paper,277.74,6,0.15,8.89
+ORD-00138,2025-10-01,Customer_111,West,Technology,Copiers,3503.22,5,0.1,408.7
+ORD-00139,2025-12-19,Customer_117,South,Furniture,Tables,1639.64,4,0.1,43.74
+ORD-00140,2025-03-01,Customer_040,South,Technology,Phones,1398.17,6,0.2,9.04
+ORD-00141,2024-03-09,Customer_034,West,Furniture,Chairs,183.19,2,0.2,20.45
+ORD-00142,2025-08-23,Customer_109,West,Technology,Copiers,8349.22,7,0.05,2042.07
+ORD-00143,2024-10-21,Customer_058,West,Technology,Copiers,2920.86,4,0.0,575.47
+ORD-00144,2024-12-24,Customer_110,West,Technology,Copiers,1443.13,5,0.15,22.15
+ORD-00145,2025-09-15,Customer_087,Central,Technology,Copiers,791.09,5,0.2,125.56
+ORD-00146,2024-01-07,Customer_008,West,Furniture,Tables,3932.11,7,0.0,10.08
+ORD-00147,2025-06-27,Customer_084,West,Furniture,Furnishings,412.66,6,0.0,29.31
+ORD-00148,2024-02-23,Customer_114,South,Furniture,Tables,566.77,1,0.2,-48.47
+ORD-00149,2025-05-12,Customer_089,South,Technology,Machines,1903.6,4,0.3,92.71
+ORD-00150,2024-04-23,Customer_015,West,Office Supplies,Labels,65.96,5,0.0,7.0
+ORD-00151,2024-07-28,Customer_002,South,Office Supplies,Binders,296.01,5,0.05,35.8
+ORD-00152,2025-03-16,Customer_091,West,Furniture,Tables,1416.31,4,0.15,106.39
+ORD-00153,2025-02-10,Customer_148,South,Technology,Phones,3062.42,8,0.0,792.04
+ORD-00154,2025-08-10,Customer_044,South,Office Supplies,Art,116.25,7,0.0,38.35
+ORD-00155,2025-12-07,Customer_103,West,Office Supplies,Paper,58.04,2,0.0,9.91
+ORD-00156,2025-02-09,Customer_030,East,Office Supplies,Storage,201.21,3,0.0,38.86
+ORD-00157,2024-12-23,Customer_040,West,Office Supplies,Binders,62.58,3,0.05,5.11
+ORD-00158,2024-06-30,Customer_145,Central,Technology,Machines,4797.02,8,0.2,994.16
+ORD-00159,2025-10-04,Customer_071,West,Office Supplies,Binders,269.44,8,0.1,52.38
+ORD-00160,2024-12-26,Customer_074,West,Technology,Phones,2317.61,8,0.0,39.55
+ORD-00161,2025-10-22,Customer_147,East,Furniture,Furnishings,67.3,1,0.1,13.31
+ORD-00162,2024-11-25,Customer_088,West,Technology,Machines,721.72,1,0.1,-2.85
+ORD-00163,2025-05-31,Customer_041,Central,Technology,Accessories,106.07,8,0.1,12.96
+ORD-00164,2025-01-16,Customer_086,West,Office Supplies,Art,106.62,6,0.2,15.93
+ORD-00165,2024-12-03,Customer_037,Central,Furniture,Furnishings,141.87,3,0.05,-4.69
+ORD-00166,2024-11-13,Customer_085,East,Technology,Machines,533.01,2,0.05,80.05
+ORD-00167,2025-11-17,Customer_093,Central,Technology,Phones,3201.45,7,0.15,179.44
+ORD-00168,2024-07-03,Customer_036,East,Furniture,Bookcases,3819.98,8,0.0,106.82
+ORD-00169,2024-03-20,Customer_034,South,Office Supplies,Paper,26.34,1,0.2,1.87
+ORD-00170,2024-06-06,Customer_106,Central,Furniture,Tables,1844.28,3,0.2,39.29
+ORD-00171,2025-11-23,Customer_115,East,Technology,Accessories,611.69,5,0.3,73.13
+ORD-00172,2025-06-30,Customer_147,South,Furniture,Bookcases,2717.16,8,0.3,-235.84
+ORD-00173,2025-04-17,Customer_036,Central,Office Supplies,Art,186.46,7,0.0,53.15
+ORD-00174,2024-02-23,Customer_032,Central,Technology,Machines,2118.02,2,0.2,389.22
+ORD-00175,2024-03-26,Customer_057,South,Furniture,Bookcases,552.74,3,0.3,-7.6
+ORD-00176,2024-12-23,Customer_021,Central,Furniture,Furnishings,104.74,6,0.0,7.94
+ORD-00177,2024-08-17,Customer_010,Central,Furniture,Bookcases,1975.07,6,0.3,-199.85
+ORD-00178,2025-04-28,Customer_021,West,Technology,Accessories,997.35,8,0.1,149.21
+ORD-00179,2024-09-19,Customer_061,Central,Furniture,Tables,3836.47,7,0.0,739.87
+ORD-00180,2024-05-04,Customer_128,West,Furniture,Tables,3579.71,8,0.0,-24.14
+ORD-00181,2025-10-09,Customer_091,East,Technology,Accessories,592.15,5,0.1,-20.45
+ORD-00182,2025-08-07,Customer_018,West,Office Supplies,Binders,92.64,2,0.15,25.93
+ORD-00183,2025-02-03,Customer_092,West,Office Supplies,Paper,227.78,6,0.05,56.19
+ORD-00184,2024-12-19,Customer_140,Central,Furniture,Chairs,2192.73,6,0.0,-58.54
+ORD-00185,2025-10-20,Customer_035,West,Furniture,Furnishings,942.81,8,0.2,-52.15
+ORD-00186,2025-04-13,Customer_080,South,Furniture,Bookcases,626.74,4,0.0,34.27
+ORD-00187,2025-07-10,Customer_013,Central,Office Supplies,Storage,89.7,4,0.05,11.62
+ORD-00188,2024-10-06,Customer_099,Central,Furniture,Bookcases,1444.18,7,0.2,31.66
+ORD-00189,2024-07-10,Customer_109,West,Office Supplies,Art,70.93,5,0.3,-2.85
+ORD-00190,2025-03-16,Customer_076,Central,Technology,Accessories,610.93,6,0.0,14.67
+ORD-00191,2025-04-01,Customer_091,South,Technology,Machines,2533.1,8,0.05,295.46
+ORD-00192,2024-10-08,Customer_041,West,Technology,Phones,768.28,7,0.05,104.81
+ORD-00193,2024-05-26,Customer_094,Central,Technology,Machines,297.44,2,0.0,69.47
+ORD-00194,2025-01-27,Customer_020,East,Technology,Phones,3859.05,8,0.05,363.15
+ORD-00195,2025-06-26,Customer_007,East,Office Supplies,Art,88.88,5,0.0,29.17
+ORD-00196,2025-05-26,Customer_115,East,Technology,Machines,2620.02,2,0.05,563.28
+ORD-00197,2025-09-18,Customer_045,South,Office Supplies,Art,26.06,3,0.3,-1.11
+ORD-00198,2024-03-30,Customer_077,East,Technology,Copiers,2128.29,2,0.15,234.43
+ORD-00199,2025-12-29,Customer_036,East,Technology,Accessories,578.06,4,0.0,170.84
+ORD-00200,2025-05-20,Customer_142,East,Furniture,Bookcases,1664.44,6,0.1,276.46
+ORD-00201,2025-09-18,Customer_105,West,Furniture,Chairs,1322.18,8,0.15,40.64
+ORD-00202,2024-05-08,Customer_142,East,Office Supplies,Paper,178.49,6,0.0,54.15
+ORD-00203,2024-05-12,Customer_040,Central,Office Supplies,Labels,16.06,1,0.3,-0.45
+ORD-00204,2024-06-17,Customer_133,Central,Furniture,Bookcases,1793.36,4,0.05,406.64
+ORD-00205,2024-03-21,Customer_137,West,Office Supplies,Binders,261.32,5,0.0,59.45
+ORD-00206,2025-05-29,Customer_087,West,Technology,Accessories,329.37,3,0.0,65.09
+ORD-00207,2024-01-30,Customer_147,South,Furniture,Chairs,1723.85,5,0.2,-80.6
+ORD-00208,2025-09-24,Customer_124,East,Technology,Phones,1714.19,5,0.2,371.97
+ORD-00209,2025-12-02,Customer_124,South,Office Supplies,Storage,121.58,1,0.0,20.9
+ORD-00210,2024-07-27,Customer_089,South,Office Supplies,Labels,25.46,6,0.2,6.78
+ORD-00211,2024-05-13,Customer_069,South,Office Supplies,Labels,89.51,6,0.0,16.11
+ORD-00212,2024-09-10,Customer_064,East,Furniture,Chairs,483.75,7,0.3,19.16
+ORD-00213,2024-12-01,Customer_120,South,Technology,Copiers,1250.71,3,0.1,329.93
+ORD-00214,2024-11-11,Customer_062,East,Office Supplies,Paper,59.22,7,0.15,7.38
+ORD-00215,2025-08-20,Customer_121,Central,Office Supplies,Paper,52.9,8,0.15,13.34
+ORD-00216,2025-07-03,Customer_104,Central,Furniture,Chairs,957.77,5,0.2,-0.26
+ORD-00217,2024-02-16,Customer_019,South,Office Supplies,Paper,138.19,4,0.05,26.04
+ORD-00218,2025-05-31,Customer_101,Central,Office Supplies,Labels,16.87,2,0.0,5.61
+ORD-00219,2024-12-13,Customer_129,West,Technology,Copiers,4745.35,4,0.15,475.66
+ORD-00220,2024-02-16,Customer_132,East,Furniture,Tables,4600.89,8,0.15,205.18
+ORD-00221,2024-12-01,Customer_131,South,Technology,Copiers,1777.05,5,0.15,86.03
+ORD-00222,2025-12-26,Customer_029,South,Technology,Copiers,886.89,1,0.05,72.61
+ORD-00223,2025-08-20,Customer_149,East,Office Supplies,Paper,151.32,5,0.2,31.0
+ORD-00224,2024-02-22,Customer_063,West,Technology,Machines,2371.02,7,0.0,584.45
+ORD-00225,2025-08-09,Customer_106,East,Technology,Phones,1528.97,8,0.05,165.33
+ORD-00226,2025-02-24,Customer_054,Central,Technology,Machines,1057.56,1,0.2,-30.22
+ORD-00227,2025-11-09,Customer_088,Central,Office Supplies,Labels,28.8,3,0.1,8.02
+ORD-00228,2025-11-23,Customer_077,East,Technology,Copiers,4626.51,4,0.0,387.25
+ORD-00229,2024-10-31,Customer_144,Central,Office Supplies,Binders,429.08,8,0.05,71.42
+ORD-00230,2024-10-21,Customer_038,Central,Furniture,Furnishings,663.49,7,0.3,-27.51
+ORD-00231,2024-02-13,Customer_123,East,Office Supplies,Paper,153.92,8,0.2,7.22
+ORD-00232,2024-07-25,Customer_062,East,Technology,Copiers,8447.45,5,0.0,276.81
+ORD-00233,2024-02-21,Customer_121,West,Technology,Accessories,117.73,1,0.0,14.6
+ORD-00234,2025-11-28,Customer_122,South,Furniture,Chairs,1179.55,3,0.1,142.57
+ORD-00235,2025-10-28,Customer_147,East,Furniture,Bookcases,145.67,1,0.3,-17.21
+ORD-00236,2025-07-01,Customer_046,West,Technology,Phones,1986.63,3,0.1,456.28
+ORD-00237,2025-02-10,Customer_146,West,Office Supplies,Binders,375.91,5,0.0,16.08
+ORD-00238,2024-12-09,Customer_120,Central,Office Supplies,Art,395.9,8,0.0,116.92
+ORD-00239,2024-07-16,Customer_048,West,Furniture,Bookcases,895.18,8,0.2,-29.38
+ORD-00240,2024-12-11,Customer_104,South,Office Supplies,Labels,70.04,4,0.0,15.64
+ORD-00241,2025-06-11,Customer_123,Central,Office Supplies,Paper,54.09,2,0.0,18.09
+ORD-00242,2024-09-11,Customer_085,Central,Furniture,Bookcases,1315.65,8,0.3,-85.39
+ORD-00243,2025-08-19,Customer_031,South,Technology,Phones,1217.04,6,0.2,1.08
+ORD-00244,2024-11-10,Customer_076,Central,Furniture,Furnishings,424.2,5,0.2,-31.72
+ORD-00245,2025-09-21,Customer_096,South,Furniture,Tables,6933.93,8,0.0,669.08
+ORD-00246,2025-12-19,Customer_021,South,Technology,Machines,3248.81,4,0.3,-99.93
+ORD-00247,2025-06-24,Customer_130,East,Technology,Copiers,557.74,2,0.0,138.67
+ORD-00248,2025-08-09,Customer_150,South,Technology,Accessories,290.4,8,0.0,59.27
+ORD-00249,2024-04-03,Customer_117,West,Technology,Machines,9857.35,8,0.0,1517.78
+ORD-00250,2025-07-26,Customer_056,West,Office Supplies,Storage,1230.06,7,0.05,328.96
+ORD-00251,2024-02-16,Customer_121,West,Office Supplies,Storage,179.59,1,0.0,60.31
+ORD-00252,2024-10-20,Customer_098,South,Office Supplies,Binders,415.24,7,0.05,133.03
+ORD-00253,2025-01-21,Customer_031,East,Office Supplies,Paper,102.12,3,0.2,23.29
+ORD-00254,2025-07-04,Customer_006,Central,Office Supplies,Labels,13.8,4,0.3,-0.88
+ORD-00255,2025-04-19,Customer_040,Central,Technology,Machines,3378.83,4,0.0,466.91
+ORD-00256,2024-07-12,Customer_005,East,Technology,Phones,498.85,7,0.15,88.45
+ORD-00257,2024-07-30,Customer_013,East,Furniture,Chairs,2038.36,8,0.15,222.4
+ORD-00258,2024-02-15,Customer_015,East,Office Supplies,Art,39.24,4,0.3,7.62
+ORD-00259,2025-05-30,Customer_083,East,Office Supplies,Binders,336.6,6,0.15,56.17
+ORD-00260,2024-11-05,Customer_045,South,Furniture,Tables,2212.88,5,0.0,281.07
+ORD-00261,2025-07-23,Customer_107,South,Office Supplies,Paper,286.53,7,0.3,26.46
+ORD-00262,2024-06-01,Customer_077,East,Office Supplies,Art,93.14,8,0.0,27.46
+ORD-00263,2025-04-19,Customer_053,Central,Furniture,Furnishings,392.82,3,0.1,-0.84
+ORD-00264,2025-10-24,Customer_049,West,Furniture,Furnishings,218.62,2,0.15,27.3
+ORD-00265,2024-10-01,Customer_144,East,Office Supplies,Labels,31.73,2,0.0,8.93
+ORD-00266,2025-05-05,Customer_031,South,Furniture,Bookcases,200.37,1,0.0,48.32
+ORD-00267,2024-09-05,Customer_073,South,Technology,Accessories,259.15,4,0.15,11.4
+ORD-00268,2025-04-22,Customer_120,West,Technology,Copiers,3360.37,6,0.15,713.55
+ORD-00269,2025-04-25,Customer_057,East,Office Supplies,Binders,225.22,7,0.0,47.02
+ORD-00270,2024-01-17,Customer_085,East,Office Supplies,Labels,156.27,7,0.05,10.66
+ORD-00271,2025-01-23,Customer_126,South,Technology,Accessories,535.12,6,0.05,113.18
+ORD-00272,2025-04-16,Customer_139,West,Furniture,Bookcases,1142.27,8,0.0,268.51
+ORD-00273,2025-06-20,Customer_036,East,Furniture,Chairs,300.8,1,0.3,-43.04
+ORD-00274,2024-03-10,Customer_124,South,Technology,Accessories,72.75,8,0.05,0.05
+ORD-00275,2024-01-17,Customer_005,South,Furniture,Furnishings,49.55,5,0.15,9.95
+ORD-00276,2024-07-02,Customer_065,Central,Furniture,Chairs,1096.09,4,0.0,159.96
+ORD-00277,2024-09-30,Customer_058,Central,Office Supplies,Paper,160.76,7,0.1,28.05
+ORD-00278,2025-12-01,Customer_015,West,Furniture,Chairs,721.95,7,0.1,65.56
+ORD-00279,2025-12-20,Customer_145,West,Furniture,Chairs,1483.71,7,0.2,185.93
+ORD-00280,2025-06-24,Customer_020,Central,Furniture,Tables,2165.28,8,0.05,-94.26
+ORD-00281,2025-07-10,Customer_037,South,Technology,Phones,1156.33,6,0.0,333.53
+ORD-00282,2024-03-19,Customer_085,South,Office Supplies,Binders,262.42,7,0.2,62.71
+ORD-00283,2024-05-23,Customer_060,West,Technology,Phones,2583.52,6,0.0,75.71
+ORD-00284,2024-12-14,Customer_116,South,Technology,Machines,8738.93,6,0.0,1662.47
+ORD-00285,2024-08-21,Customer_098,West,Office Supplies,Labels,165.52,7,0.0,40.37
+ORD-00286,2025-09-25,Customer_040,South,Office Supplies,Binders,110.57,2,0.05,7.6
+ORD-00287,2024-11-20,Customer_070,West,Office Supplies,Paper,45.15,5,0.1,5.1
+ORD-00288,2024-05-15,Customer_091,West,Furniture,Tables,3193.15,7,0.0,-102.57
+ORD-00289,2025-09-03,Customer_022,East,Technology,Copiers,1496.38,1,0.05,159.58
+ORD-00290,2025-08-08,Customer_069,South,Technology,Accessories,377.62,3,0.0,30.46
+ORD-00291,2024-05-29,Customer_020,Central,Furniture,Tables,3052.67,7,0.05,267.93
+ORD-00292,2024-09-14,Customer_078,West,Furniture,Furnishings,335.28,4,0.1,-14.39
+ORD-00293,2025-02-09,Customer_035,Central,Office Supplies,Labels,57.98,6,0.1,6.11
+ORD-00294,2024-11-24,Customer_075,South,Technology,Accessories,244.05,3,0.1,62.38
+ORD-00295,2025-08-12,Customer_145,East,Furniture,Bookcases,1540.83,7,0.05,-35.95
+ORD-00296,2025-08-29,Customer_054,South,Technology,Accessories,100.2,1,0.2,6.86
+ORD-00297,2024-10-25,Customer_078,East,Technology,Phones,3729.79,7,0.2,297.6
+ORD-00298,2024-09-15,Customer_123,South,Technology,Accessories,917.14,7,0.0,123.56
+ORD-00299,2025-07-01,Customer_138,West,Technology,Machines,4133.3,6,0.2,821.08
+ORD-00300,2024-04-21,Customer_103,Central,Furniture,Bookcases,120.3,1,0.15,24.37
+ORD-00301,2025-03-16,Customer_143,East,Furniture,Chairs,396.05,4,0.15,52.1
+ORD-00302,2025-04-01,Customer_124,West,Office Supplies,Art,70.58,3,0.05,22.71
+ORD-00303,2024-10-29,Customer_117,East,Office Supplies,Paper,32.44,3,0.05,3.77
+ORD-00304,2025-06-17,Customer_082,West,Office Supplies,Storage,812.15,8,0.2,145.4
+ORD-00305,2024-11-03,Customer_043,East,Furniture,Chairs,424.11,6,0.2,-32.74
+ORD-00306,2025-06-12,Customer_104,East,Furniture,Tables,2382.48,7,0.1,-12.97
+ORD-00307,2024-07-09,Customer_100,West,Technology,Machines,2353.74,4,0.1,335.79
+ORD-00308,2025-12-22,Customer_138,East,Furniture,Tables,573.09,2,0.15,-35.52
+ORD-00309,2025-01-09,Customer_136,Central,Office Supplies,Binders,155.1,5,0.2,35.49
+ORD-00310,2025-09-03,Customer_118,East,Office Supplies,Labels,20.95,2,0.05,2.68
+ORD-00311,2025-11-20,Customer_031,East,Technology,Copiers,2665.32,2,0.2,-79.47
+ORD-00312,2024-11-08,Customer_036,South,Furniture,Tables,1048.51,3,0.15,25.21
+ORD-00313,2025-03-09,Customer_074,East,Furniture,Furnishings,252.37,3,0.15,-10.71
+ORD-00314,2024-07-10,Customer_050,South,Office Supplies,Art,192.67,6,0.0,35.72
+ORD-00315,2025-07-29,Customer_114,South,Technology,Machines,4844.07,8,0.1,862.45
+ORD-00316,2024-06-20,Customer_058,Central,Furniture,Chairs,1423.01,4,0.05,-67.87
+ORD-00317,2024-06-21,Customer_147,West,Office Supplies,Labels,129.73,8,0.15,18.26
+ORD-00318,2024-10-01,Customer_140,East,Technology,Copiers,731.06,1,0.3,80.92
+ORD-00319,2025-03-11,Customer_023,South,Furniture,Tables,316.99,1,0.1,1.22
+ORD-00320,2024-04-30,Customer_110,East,Furniture,Tables,3159.86,6,0.3,215.59
+ORD-00321,2025-09-22,Customer_072,East,Furniture,Tables,641.37,1,0.15,8.17
+ORD-00322,2024-11-27,Customer_025,East,Technology,Copiers,2195.9,5,0.3,108.31
+ORD-00323,2025-02-25,Customer_064,East,Furniture,Bookcases,1062.79,3,0.2,159.23
+ORD-00324,2025-12-29,Customer_069,South,Office Supplies,Binders,389.79,7,0.1,18.57
+ORD-00325,2025-01-19,Customer_072,Central,Office Supplies,Paper,71.73,2,0.1,11.45
+ORD-00326,2025-04-10,Customer_092,West,Office Supplies,Storage,242.82,2,0.2,63.53
+ORD-00327,2025-07-01,Customer_073,Central,Office Supplies,Binders,279.28,4,0.1,23.9
+ORD-00328,2025-07-14,Customer_013,West,Technology,Accessories,590.11,8,0.3,-1.11
+ORD-00329,2024-04-11,Customer_110,East,Technology,Machines,331.54,3,0.1,33.8
+ORD-00330,2025-12-06,Customer_065,West,Furniture,Bookcases,691.8,5,0.0,108.18
+ORD-00331,2025-01-15,Customer_060,South,Technology,Accessories,67.63,5,0.2,9.46
+ORD-00332,2025-11-02,Customer_058,South,Furniture,Chairs,643.22,8,0.0,-0.12
+ORD-00333,2024-01-10,Customer_019,East,Furniture,Bookcases,2359.6,7,0.2,-165.99
+ORD-00334,2025-01-27,Customer_035,East,Furniture,Chairs,673.65,6,0.05,-11.02
+ORD-00335,2024-03-11,Customer_055,East,Technology,Phones,1381.42,3,0.1,97.19
+ORD-00336,2025-02-25,Customer_032,South,Technology,Machines,2607.9,2,0.0,109.54
+ORD-00337,2024-12-25,Customer_064,Central,Office Supplies,Storage,763.43,4,0.05,164.81
+ORD-00338,2025-12-08,Customer_014,East,Furniture,Bookcases,506.69,4,0.2,3.81
+ORD-00339,2025-05-21,Customer_004,Central,Office Supplies,Paper,31.04,2,0.15,7.89
+ORD-00340,2024-11-20,Customer_045,South,Furniture,Furnishings,867.92,7,0.05,92.35
+ORD-00341,2024-03-15,Customer_102,Central,Furniture,Chairs,340.41,4,0.0,80.6
+ORD-00342,2025-10-05,Customer_138,East,Technology,Machines,4851.04,7,0.0,932.18
+ORD-00343,2024-10-11,Customer_084,South,Furniture,Bookcases,291.14,4,0.3,-28.64
+ORD-00344,2025-08-23,Customer_062,West,Technology,Phones,1621.34,7,0.2,350.26
+ORD-00345,2024-09-07,Customer_045,West,Furniture,Furnishings,24.93,1,0.05,3.55
+ORD-00346,2024-01-13,Customer_134,Central,Technology,Accessories,347.38,3,0.1,87.16
+ORD-00347,2024-06-19,Customer_008,Central,Office Supplies,Binders,243.93,5,0.2,57.55
+ORD-00348,2025-03-15,Customer_093,West,Office Supplies,Labels,6.24,2,0.1,0.88
+ORD-00349,2025-05-26,Customer_147,West,Technology,Accessories,249.35,5,0.3,-18.48
+ORD-00350,2024-08-21,Customer_094,South,Technology,Phones,92.59,1,0.0,1.28
+ORD-00351,2024-06-02,Customer_107,Central,Furniture,Chairs,1991.92,7,0.0,112.62
+ORD-00352,2024-10-04,Customer_133,West,Furniture,Bookcases,121.34,1,0.0,3.27
+ORD-00353,2025-02-14,Customer_117,West,Furniture,Furnishings,623.41,5,0.05,-19.69
+ORD-00354,2025-01-12,Customer_119,Central,Furniture,Bookcases,1249.75,5,0.2,96.0
+ORD-00355,2025-08-28,Customer_105,West,Office Supplies,Binders,238.67,4,0.0,10.0
+ORD-00356,2024-08-26,Customer_097,Central,Technology,Copiers,1139.34,1,0.05,-19.44
+ORD-00357,2024-04-16,Customer_024,West,Furniture,Tables,447.46,1,0.0,77.63
+ORD-00358,2024-08-25,Customer_022,West,Technology,Machines,5838.4,6,0.1,1502.61
+ORD-00359,2025-06-01,Customer_034,East,Furniture,Furnishings,18.43,1,0.1,2.28
+ORD-00360,2024-10-25,Customer_084,Central,Office Supplies,Storage,1302.67,7,0.2,286.03
+ORD-00361,2025-04-08,Customer_150,West,Office Supplies,Binders,38.7,4,0.0,10.6
+ORD-00362,2024-06-08,Customer_092,East,Furniture,Tables,2541.58,6,0.1,-98.56
+ORD-00363,2025-04-07,Customer_078,West,Office Supplies,Art,30.91,2,0.0,2.7
+ORD-00364,2024-08-08,Customer_013,Central,Office Supplies,Binders,41.54,4,0.05,5.87
+ORD-00365,2024-09-23,Customer_064,West,Furniture,Chairs,2939.48,8,0.15,387.79
+ORD-00366,2025-04-18,Customer_057,East,Furniture,Tables,150.31,1,0.3,13.42
+ORD-00367,2024-07-21,Customer_020,West,Office Supplies,Storage,299.67,2,0.15,48.95
+ORD-00368,2024-03-07,Customer_085,West,Furniture,Furnishings,172.62,2,0.3,17.92
+ORD-00369,2024-02-13,Customer_128,West,Office Supplies,Paper,69.77,7,0.3,10.63
+ORD-00370,2025-01-26,Customer_115,East,Technology,Machines,1367.72,4,0.0,112.83
+ORD-00371,2024-02-05,Customer_123,West,Technology,Accessories,859.19,8,0.1,197.47
+ORD-00372,2024-03-30,Customer_135,East,Office Supplies,Art,30.24,4,0.2,7.12
+ORD-00373,2025-10-07,Customer_125,Central,Technology,Phones,4277.66,6,0.1,549.06
+ORD-00374,2025-08-02,Customer_057,West,Technology,Copiers,2372.49,3,0.0,226.96
+ORD-00375,2024-10-14,Customer_062,Central,Furniture,Furnishings,336.48,4,0.0,-3.35
+ORD-00376,2025-06-30,Customer_100,Central,Technology,Phones,2126.35,4,0.15,428.36
+ORD-00377,2024-06-26,Customer_091,East,Furniture,Tables,2969.04,6,0.15,-249.51
+ORD-00378,2025-07-30,Customer_015,East,Furniture,Furnishings,231.92,3,0.1,-14.75
+ORD-00379,2025-09-08,Customer_052,East,Furniture,Chairs,261.05,1,0.05,56.87
+ORD-00380,2024-12-14,Customer_037,West,Technology,Accessories,996.18,6,0.0,6.55
+ORD-00381,2025-06-22,Customer_078,Central,Office Supplies,Paper,152.01,7,0.15,2.71
+ORD-00382,2024-05-19,Customer_144,Central,Furniture,Furnishings,773.49,8,0.2,-11.46
+ORD-00383,2024-08-16,Customer_001,South,Technology,Accessories,365.41,5,0.0,19.48
+ORD-00384,2025-08-04,Customer_128,East,Furniture,Tables,1887.56,4,0.2,112.62
+ORD-00385,2024-12-05,Customer_023,Central,Technology,Phones,1416.7,6,0.0,270.39
+ORD-00386,2025-04-02,Customer_028,West,Furniture,Bookcases,304.31,2,0.05,5.93
+ORD-00387,2024-02-19,Customer_097,Central,Office Supplies,Art,101.06,3,0.1,15.45
+ORD-00388,2025-07-13,Customer_009,Central,Office Supplies,Paper,202.34,4,0.0,35.49
+ORD-00389,2024-01-21,Customer_097,East,Office Supplies,Storage,453.42,2,0.05,33.34
+ORD-00390,2024-03-17,Customer_043,South,Technology,Phones,1984.53,8,0.2,-120.47
+ORD-00391,2024-06-09,Customer_139,Central,Furniture,Chairs,729.02,4,0.1,97.8
+ORD-00392,2025-11-07,Customer_126,East,Office Supplies,Storage,63.74,1,0.1,11.25
+ORD-00393,2024-02-25,Customer_123,East,Office Supplies,Paper,99.81,5,0.3,13.34
+ORD-00394,2024-04-09,Customer_030,Central,Furniture,Tables,1266.25,5,0.0,129.25
+ORD-00395,2025-02-11,Customer_100,East,Office Supplies,Art,225.3,5,0.0,52.4
+ORD-00396,2025-01-14,Customer_068,East,Office Supplies,Storage,55.9,1,0.05,8.63
+ORD-00397,2024-10-02,Customer_139,South,Technology,Phones,343.67,2,0.0,68.89
+ORD-00398,2025-08-26,Customer_122,East,Furniture,Chairs,2327.01,7,0.15,264.4
+ORD-00399,2025-05-02,Customer_133,East,Office Supplies,Paper,22.71,1,0.15,3.61
+ORD-00400,2024-05-03,Customer_033,West,Office Supplies,Binders,228.39,3,0.0,64.53
+ORD-00401,2025-03-09,Customer_082,West,Furniture,Furnishings,80.36,3,0.3,2.69
+ORD-00402,2024-03-30,Customer_118,West,Office Supplies,Labels,46.78,6,0.3,0.84
+ORD-00403,2025-12-18,Customer_150,West,Technology,Machines,772.58,3,0.0,131.32
+ORD-00404,2024-04-18,Customer_125,South,Technology,Phones,3463.84,6,0.1,153.24
+ORD-00405,2024-02-08,Customer_085,East,Furniture,Bookcases,1702.95,7,0.0,134.09
+ORD-00406,2024-02-20,Customer_078,Central,Technology,Machines,8335.01,6,0.0,844.84
+ORD-00407,2024-10-14,Customer_114,Central,Office Supplies,Paper,233.95,4,0.0,30.45
+ORD-00408,2024-10-02,Customer_105,South,Technology,Machines,1893.94,2,0.0,250.98
+ORD-00409,2025-06-12,Customer_130,South,Office Supplies,Paper,100.02,3,0.0,13.34
+ORD-00410,2024-05-18,Customer_009,South,Technology,Phones,527.98,4,0.3,-46.31
+ORD-00411,2024-02-21,Customer_032,West,Office Supplies,Binders,168.79,8,0.15,17.99
+ORD-00412,2024-09-04,Customer_142,Central,Office Supplies,Art,64.93,3,0.3,5.02
+ORD-00413,2024-12-18,Customer_013,East,Furniture,Bookcases,744.9,2,0.05,-36.7
+ORD-00414,2025-08-08,Customer_132,West,Furniture,Tables,2374.83,4,0.05,327.67
+ORD-00415,2025-11-29,Customer_058,Central,Furniture,Furnishings,350.91,3,0.15,51.85
+ORD-00416,2025-09-14,Customer_065,East,Office Supplies,Storage,561.51,7,0.3,22.24
+ORD-00417,2025-04-22,Customer_131,Central,Office Supplies,Labels,124.71,7,0.15,2.27
+ORD-00418,2025-07-28,Customer_071,Central,Technology,Copiers,1156.47,2,0.1,-18.33
+ORD-00419,2024-10-10,Customer_104,Central,Office Supplies,Storage,237.06,4,0.0,66.76
+ORD-00420,2025-11-28,Customer_104,South,Furniture,Chairs,1531.87,5,0.05,328.7
+ORD-00421,2024-02-06,Customer_122,Central,Technology,Accessories,214.48,4,0.2,19.39
+ORD-00422,2025-06-03,Customer_033,Central,Office Supplies,Binders,193.48,3,0.05,10.02
+ORD-00423,2025-07-26,Customer_079,South,Furniture,Bookcases,1335.35,4,0.05,12.68
+ORD-00424,2024-12-05,Customer_014,West,Office Supplies,Storage,854.61,8,0.3,-25.35
+ORD-00425,2025-04-28,Customer_014,East,Furniture,Chairs,2385.8,7,0.15,-7.14
+ORD-00426,2024-05-20,Customer_047,West,Furniture,Bookcases,1967.62,8,0.0,108.05
+ORD-00427,2025-05-14,Customer_054,East,Office Supplies,Binders,27.82,1,0.0,4.89
+ORD-00428,2025-08-13,Customer_110,South,Furniture,Furnishings,239.86,2,0.0,34.62
+ORD-00429,2025-03-15,Customer_004,Central,Office Supplies,Art,10.3,4,0.2,0.84
+ORD-00430,2025-06-27,Customer_089,Central,Furniture,Chairs,1321.59,4,0.0,222.1
+ORD-00431,2024-05-12,Customer_012,Central,Furniture,Furnishings,402.34,5,0.0,-8.21
+ORD-00432,2024-10-24,Customer_035,Central,Office Supplies,Labels,84.87,6,0.1,23.03
+ORD-00433,2025-05-16,Customer_034,East,Office Supplies,Binders,115.72,7,0.0,12.56
+ORD-00434,2024-01-23,Customer_066,West,Technology,Accessories,26.27,1,0.1,5.99
+ORD-00435,2025-08-31,Customer_107,South,Furniture,Chairs,321.82,1,0.0,53.72
+ORD-00436,2025-01-24,Customer_003,Central,Furniture,Bookcases,821.97,3,0.0,138.55
+ORD-00437,2025-03-06,Customer_036,South,Technology,Phones,2338.51,5,0.15,302.11
+ORD-00438,2024-04-17,Customer_052,Central,Technology,Phones,484.57,2,0.1,11.92
+ORD-00439,2025-06-19,Customer_128,East,Furniture,Bookcases,1862.39,5,0.0,-52.48
+ORD-00440,2025-12-05,Customer_029,South,Office Supplies,Storage,56.09,1,0.2,-0.19
+ORD-00441,2024-06-01,Customer_117,Central,Furniture,Chairs,660.67,2,0.05,89.72
+ORD-00442,2024-09-27,Customer_075,Central,Office Supplies,Paper,22.03,3,0.3,-1.17
+ORD-00443,2025-11-24,Customer_012,West,Office Supplies,Art,52.8,2,0.3,8.58
+ORD-00444,2024-05-21,Customer_024,Central,Technology,Accessories,438.8,8,0.15,12.28
+ORD-00445,2024-12-16,Customer_123,South,Furniture,Chairs,1734.99,8,0.05,335.22
+ORD-00446,2025-10-26,Customer_107,South,Furniture,Chairs,90.32,1,0.3,-8.78
+ORD-00447,2025-08-05,Customer_008,East,Technology,Machines,1733.45,7,0.3,4.47
+ORD-00448,2025-05-09,Customer_081,West,Office Supplies,Paper,430.54,8,0.0,25.4
+ORD-00449,2025-12-22,Customer_025,South,Technology,Accessories,898.61,6,0.15,93.84
+ORD-00450,2025-11-08,Customer_143,West,Technology,Accessories,636.24,7,0.0,160.15
+ORD-00451,2024-01-12,Customer_043,West,Technology,Accessories,531.76,8,0.3,23.26
+ORD-00452,2025-05-18,Customer_141,South,Office Supplies,Binders,145.74,5,0.0,27.99
+ORD-00453,2025-02-16,Customer_115,Central,Furniture,Chairs,1998.92,8,0.0,433.72
+ORD-00454,2024-05-01,Customer_001,West,Office Supplies,Paper,74.52,7,0.0,15.44
+ORD-00455,2025-09-10,Customer_088,Central,Technology,Copiers,5179.79,4,0.2,680.84
+ORD-00456,2024-02-25,Customer_116,West,Furniture,Furnishings,361.45,8,0.2,31.5
+ORD-00457,2024-04-09,Customer_075,Central,Technology,Accessories,35.19,6,0.3,2.99
+ORD-00458,2025-12-19,Customer_105,West,Furniture,Chairs,3294.76,8,0.0,680.54
+ORD-00459,2024-09-17,Customer_049,Central,Technology,Accessories,281.8,7,0.0,38.64
+ORD-00460,2024-04-20,Customer_118,East,Office Supplies,Paper,78.35,2,0.3,15.87
+ORD-00461,2025-05-25,Customer_131,East,Furniture,Chairs,1395.0,7,0.3,42.6
+ORD-00462,2025-12-09,Customer_083,South,Technology,Accessories,400.94,3,0.0,46.6
+ORD-00463,2025-03-04,Customer_035,East,Technology,Accessories,313.83,6,0.05,37.14
+ORD-00464,2025-02-26,Customer_142,East,Technology,Copiers,7397.15,6,0.2,1117.31
+ORD-00465,2024-07-24,Customer_046,Central,Furniture,Bookcases,876.58,3,0.2,74.53
+ORD-00466,2025-12-28,Customer_137,Central,Furniture,Bookcases,1745.97,7,0.2,199.67
+ORD-00467,2025-03-08,Customer_052,Central,Furniture,Chairs,268.05,3,0.0,43.18
+ORD-00468,2024-06-13,Customer_053,West,Office Supplies,Storage,39.53,1,0.2,8.12
+ORD-00469,2025-01-02,Customer_100,East,Office Supplies,Paper,124.44,4,0.2,20.43
+ORD-00470,2025-06-07,Customer_081,West,Technology,Copiers,1164.01,1,0.1,94.59
+ORD-00471,2024-01-14,Customer_095,East,Technology,Copiers,2716.53,8,0.3,-101.42
+ORD-00472,2024-07-17,Customer_132,West,Office Supplies,Art,22.68,2,0.0,7.46
+ORD-00473,2025-01-21,Customer_066,West,Furniture,Furnishings,245.38,5,0.0,2.03
+ORD-00474,2024-12-04,Customer_078,South,Office Supplies,Binders,35.88,6,0.15,0.1
+ORD-00475,2025-08-09,Customer_048,West,Technology,Copiers,1378.29,6,0.15,18.59
+ORD-00476,2025-06-01,Customer_055,Central,Furniture,Furnishings,602.22,7,0.0,39.04
+ORD-00477,2024-12-05,Customer_003,West,Office Supplies,Storage,451.08,8,0.15,105.83
+ORD-00478,2025-11-15,Customer_083,South,Office Supplies,Art,57.19,4,0.0,14.0
+ORD-00479,2024-04-26,Customer_096,South,Office Supplies,Storage,709.78,5,0.0,222.45
+ORD-00480,2025-05-13,Customer_025,East,Furniture,Bookcases,1733.79,4,0.05,167.6
+ORD-00481,2025-07-04,Customer_055,South,Technology,Phones,1676.58,4,0.2,199.27
+ORD-00482,2024-04-16,Customer_007,South,Furniture,Furnishings,160.83,2,0.2,15.41
+ORD-00483,2024-12-05,Customer_019,East,Furniture,Chairs,224.91,3,0.3,-15.61
+ORD-00484,2024-09-21,Customer_100,West,Office Supplies,Art,152.48,7,0.1,15.24
+ORD-00485,2025-07-01,Customer_092,West,Furniture,Chairs,287.76,1,0.2,41.57
+ORD-00486,2024-10-23,Customer_098,South,Technology,Copiers,4027.92,5,0.3,696.86
+ORD-00487,2025-11-07,Customer_140,Central,Furniture,Furnishings,127.54,4,0.0,23.47
+ORD-00488,2025-10-11,Customer_143,East,Furniture,Bookcases,2167.41,6,0.0,273.22
+ORD-00489,2024-05-06,Customer_022,Central,Furniture,Chairs,1736.84,7,0.15,124.63
+ORD-00490,2024-08-03,Customer_065,East,Technology,Copiers,1498.1,3,0.0,82.69
+ORD-00491,2024-04-27,Customer_075,West,Furniture,Chairs,2528.09,8,0.2,138.79
+ORD-00492,2024-09-13,Customer_061,West,Furniture,Tables,5213.29,8,0.05,258.8
+ORD-00493,2024-10-18,Customer_079,East,Technology,Phones,3920.87,6,0.1,392.85
+ORD-00494,2025-08-02,Customer_064,East,Technology,Copiers,10378.93,7,0.0,15.04
+ORD-00495,2025-12-30,Customer_085,South,Technology,Machines,2924.11,6,0.0,596.15
+ORD-00496,2025-04-18,Customer_021,Central,Office Supplies,Storage,1340.08,8,0.15,27.0
+ORD-00497,2024-05-23,Customer_005,West,Technology,Accessories,85.24,2,0.2,-4.04
+ORD-00498,2025-08-18,Customer_140,South,Technology,Machines,4707.52,4,0.0,778.99
+ORD-00499,2025-10-31,Customer_131,West,Furniture,Bookcases,1193.87,5,0.0,118.68
+ORD-00500,2025-02-10,Customer_043,East,Office Supplies,Labels,6.28,4,0.3,1.41
+ORD-00501,2025-04-01,Customer_092,West,Furniture,Tables,1348.22,3,0.2,147.77
+ORD-00502,2024-08-12,Customer_053,Central,Office Supplies,Binders,52.66,6,0.0,2.78
+ORD-00503,2025-02-01,Customer_134,Central,Office Supplies,Art,35.55,1,0.2,2.39
+ORD-00504,2024-09-26,Customer_020,Central,Technology,Accessories,484.02,7,0.05,76.86
+ORD-00505,2025-01-20,Customer_002,East,Furniture,Furnishings,320.79,6,0.1,52.22
+ORD-00506,2025-03-26,Customer_041,Central,Furniture,Tables,900.64,5,0.0,4.57
+ORD-00507,2025-09-08,Customer_030,South,Technology,Phones,2691.18,7,0.3,-15.97
+ORD-00508,2025-11-22,Customer_006,East,Office Supplies,Art,30.97,3,0.2,6.81
+ORD-00509,2024-02-14,Customer_043,Central,Furniture,Tables,191.32,1,0.15,-9.27
+ORD-00510,2024-07-03,Customer_073,West,Technology,Machines,751.28,1,0.2,111.48
+ORD-00511,2024-08-09,Customer_106,East,Office Supplies,Labels,198.67,8,0.0,21.02
+ORD-00512,2025-08-19,Customer_018,East,Furniture,Bookcases,767.45,6,0.1,79.78
+ORD-00513,2025-01-22,Customer_130,South,Office Supplies,Binders,41.65,4,0.15,10.22
+ORD-00514,2024-06-02,Customer_031,West,Technology,Phones,133.9,1,0.3,7.29
+ORD-00515,2025-05-08,Customer_111,South,Technology,Accessories,114.2,1,0.3,11.26
+ORD-00516,2025-01-14,Customer_090,West,Furniture,Furnishings,235.92,8,0.3,20.2
+ORD-00517,2025-03-11,Customer_140,South,Furniture,Bookcases,770.48,4,0.3,-92.35
+ORD-00518,2024-09-20,Customer_134,West,Furniture,Chairs,291.03,1,0.15,18.7
+ORD-00519,2025-01-19,Customer_040,South,Technology,Accessories,682.0,6,0.1,50.25
+ORD-00520,2025-10-29,Customer_071,South,Technology,Copiers,3457.84,7,0.15,197.77
+ORD-00521,2024-07-27,Customer_143,South,Office Supplies,Labels,160.22,8,0.0,24.2
+ORD-00522,2024-09-16,Customer_031,East,Office Supplies,Labels,55.55,7,0.2,0.63
+ORD-00523,2025-04-02,Customer_141,West,Technology,Accessories,123.71,7,0.3,-0.43
+ORD-00524,2024-06-13,Customer_112,West,Office Supplies,Paper,132.95,3,0.1,37.59
+ORD-00525,2024-03-06,Customer_103,Central,Office Supplies,Binders,25.75,1,0.2,2.2
+ORD-00526,2025-12-29,Customer_003,East,Technology,Phones,1823.59,3,0.2,142.81
+ORD-00527,2025-11-03,Customer_010,Central,Technology,Copiers,1602.53,4,0.15,-2.65
+ORD-00528,2024-09-01,Customer_091,South,Technology,Phones,1485.76,2,0.05,321.52
+ORD-00529,2025-02-19,Customer_144,Central,Technology,Accessories,194.1,2,0.0,32.0
+ORD-00530,2024-12-21,Customer_148,West,Office Supplies,Binders,180.3,4,0.1,51.19
+ORD-00531,2024-09-24,Customer_030,Central,Furniture,Furnishings,137.48,2,0.15,-0.58
+ORD-00532,2025-07-04,Customer_063,Central,Technology,Copiers,7707.73,7,0.15,713.65
+ORD-00533,2025-04-14,Customer_018,South,Technology,Machines,1219.62,1,0.1,-0.15
+ORD-00534,2025-10-10,Customer_003,Central,Furniture,Tables,4948.44,7,0.05,482.23
+ORD-00535,2024-09-11,Customer_046,South,Office Supplies,Paper,161.65,6,0.0,33.36
+ORD-00536,2024-11-17,Customer_049,South,Office Supplies,Binders,359.84,5,0.0,116.64
+ORD-00537,2024-07-23,Customer_064,Central,Furniture,Tables,3202.96,4,0.0,66.72
+ORD-00538,2024-06-08,Customer_139,West,Furniture,Chairs,2859.19,8,0.15,-258.79
+ORD-00539,2025-05-08,Customer_131,Central,Office Supplies,Labels,41.65,5,0.1,2.49
+ORD-00540,2025-02-11,Customer_009,Central,Furniture,Tables,1022.08,7,0.1,211.46
+ORD-00541,2025-02-07,Customer_081,West,Technology,Accessories,138.62,2,0.2,11.85
+ORD-00542,2024-01-13,Customer_067,East,Technology,Accessories,139.2,2,0.05,12.66
+ORD-00543,2025-07-15,Customer_109,East,Office Supplies,Binders,139.51,6,0.05,10.84
+ORD-00544,2025-03-05,Customer_147,East,Technology,Copiers,5003.32,7,0.05,588.98
+ORD-00545,2025-08-12,Customer_111,South,Technology,Accessories,518.14,5,0.3,-17.75
+ORD-00546,2024-07-19,Customer_035,Central,Furniture,Tables,488.93,1,0.0,42.27
+ORD-00547,2025-05-13,Customer_042,West,Office Supplies,Storage,132.39,1,0.1,4.59
+ORD-00548,2024-08-08,Customer_067,Central,Office Supplies,Art,76.38,2,0.1,17.44
+ORD-00549,2025-01-03,Customer_051,East,Technology,Copiers,5024.82,7,0.0,529.25
+ORD-00550,2024-10-18,Customer_021,South,Office Supplies,Storage,969.92,8,0.3,151.27
+ORD-00551,2025-09-20,Customer_087,South,Office Supplies,Art,68.65,3,0.3,-1.01
+ORD-00552,2025-10-08,Customer_059,Central,Technology,Machines,2576.92,2,0.0,125.24
+ORD-00553,2024-11-20,Customer_093,South,Technology,Copiers,8792.73,7,0.05,2187.7
+ORD-00554,2025-02-27,Customer_065,West,Furniture,Tables,1887.08,3,0.2,-74.75
+ORD-00555,2024-08-03,Customer_007,South,Furniture,Furnishings,43.96,2,0.1,3.94
+ORD-00556,2025-06-20,Customer_100,Central,Furniture,Chairs,531.32,3,0.0,83.12
+ORD-00557,2024-08-22,Customer_044,West,Furniture,Bookcases,781.68,3,0.0,92.26
+ORD-00558,2024-02-05,Customer_139,Central,Technology,Copiers,6592.36,6,0.3,249.5
+ORD-00559,2025-07-15,Customer_145,South,Office Supplies,Binders,198.1,3,0.15,33.04
+ORD-00560,2025-06-20,Customer_023,South,Technology,Copiers,11218.12,8,0.15,175.43
+ORD-00561,2024-11-11,Customer_035,Central,Office Supplies,Art,76.05,5,0.0,3.04
+ORD-00562,2024-10-20,Customer_003,South,Office Supplies,Labels,12.27,8,0.3,0.96
+ORD-00563,2024-10-26,Customer_144,South,Technology,Accessories,870.26,6,0.0,107.5
+ORD-00564,2025-02-08,Customer_068,West,Furniture,Tables,3320.49,7,0.3,-104.57
+ORD-00565,2025-03-08,Customer_137,Central,Technology,Accessories,460.07,5,0.05,81.45
+ORD-00566,2025-02-26,Customer_116,Central,Furniture,Chairs,737.45,5,0.0,111.4
+ORD-00567,2025-12-18,Customer_137,West,Technology,Machines,362.91,1,0.0,5.4
+ORD-00568,2024-07-09,Customer_024,East,Furniture,Bookcases,1188.83,8,0.2,-127.85
+ORD-00569,2024-01-16,Customer_096,South,Office Supplies,Binders,104.95,5,0.3,18.35
+ORD-00570,2025-12-14,Customer_101,West,Furniture,Bookcases,313.49,3,0.0,12.52
+ORD-00571,2025-07-10,Customer_004,West,Office Supplies,Binders,65.12,5,0.3,3.22
+ORD-00572,2024-09-11,Customer_025,East,Office Supplies,Art,14.62,1,0.0,2.61
+ORD-00573,2025-04-29,Customer_141,West,Office Supplies,Storage,564.03,3,0.2,106.3
+ORD-00574,2024-09-16,Customer_029,East,Office Supplies,Storage,43.19,1,0.3,5.83
+ORD-00575,2025-10-10,Customer_063,West,Office Supplies,Storage,78.8,5,0.15,1.84
+ORD-00576,2024-02-13,Customer_064,East,Technology,Machines,3031.74,3,0.05,648.0
+ORD-00577,2025-05-26,Customer_040,West,Furniture,Bookcases,470.26,1,0.0,31.35
+ORD-00578,2024-05-08,Customer_050,West,Office Supplies,Binders,117.9,6,0.3,23.88
+ORD-00579,2025-12-06,Customer_113,Central,Office Supplies,Storage,926.17,5,0.0,171.89
+ORD-00580,2025-07-09,Customer_120,Central,Technology,Machines,932.5,3,0.15,48.3
+ORD-00581,2025-09-05,Customer_068,Central,Technology,Accessories,53.59,3,0.1,2.88
+ORD-00582,2025-04-09,Customer_062,Central,Furniture,Furnishings,95.81,1,0.15,15.77
+ORD-00583,2024-03-05,Customer_073,Central,Technology,Machines,2048.58,8,0.3,123.82
+ORD-00584,2025-02-23,Customer_034,East,Technology,Copiers,664.53,2,0.0,166.5
+ORD-00585,2024-02-02,Customer_100,South,Furniture,Chairs,519.17,2,0.0,68.17
+ORD-00586,2025-06-22,Customer_004,East,Technology,Copiers,785.37,4,0.15,127.9
+ORD-00587,2025-11-02,Customer_107,Central,Office Supplies,Paper,29.21,1,0.05,5.55
+ORD-00588,2025-12-26,Customer_056,West,Furniture,Bookcases,416.47,2,0.3,-22.42
+ORD-00589,2024-04-13,Customer_064,East,Technology,Accessories,397.78,4,0.0,62.79
+ORD-00590,2025-07-25,Customer_110,West,Technology,Machines,5493.85,6,0.2,371.47
+ORD-00591,2024-06-19,Customer_114,Central,Furniture,Furnishings,205.68,3,0.15,42.58
+ORD-00592,2024-11-18,Customer_083,East,Technology,Copiers,7565.64,7,0.3,642.87
+ORD-00593,2025-07-30,Customer_115,South,Technology,Accessories,344.43,5,0.05,93.34
+ORD-00594,2024-01-01,Customer_078,West,Technology,Phones,669.28,1,0.15,-8.01
+ORD-00595,2024-11-03,Customer_071,East,Furniture,Tables,551.22,1,0.3,55.99
+ORD-00596,2024-04-06,Customer_150,East,Furniture,Furnishings,170.41,3,0.05,8.97
+ORD-00597,2024-08-26,Customer_020,Central,Office Supplies,Storage,217.76,7,0.15,57.24
+ORD-00598,2025-05-09,Customer_010,South,Furniture,Furnishings,213.52,2,0.15,21.39
+ORD-00599,2024-03-21,Customer_031,East,Furniture,Bookcases,1383.54,7,0.1,282.34
+ORD-00600,2025-10-30,Customer_011,Central,Technology,Phones,3703.54,7,0.0,338.63
+ORD-00601,2025-07-06,Customer_101,South,Technology,Accessories,256.86,4,0.0,3.89
+ORD-00602,2025-09-01,Customer_034,Central,Technology,Phones,785.2,5,0.3,10.44
+ORD-00603,2024-03-25,Customer_129,South,Office Supplies,Labels,127.3,7,0.05,6.11
+ORD-00604,2025-12-15,Customer_147,East,Furniture,Tables,1782.43,4,0.1,77.71
+ORD-00605,2025-07-28,Customer_148,West,Technology,Accessories,173.87,5,0.3,4.18
+ORD-00606,2024-04-25,Customer_007,Central,Technology,Machines,4157.74,6,0.0,400.06
+ORD-00607,2024-06-22,Customer_012,East,Office Supplies,Labels,142.1,8,0.15,4.44
+ORD-00608,2024-07-23,Customer_063,East,Technology,Copiers,814.77,2,0.0,180.78
+ORD-00609,2024-10-21,Customer_006,Central,Furniture,Bookcases,699.83,2,0.05,54.25
+ORD-00610,2024-08-02,Customer_037,West,Technology,Accessories,182.98,5,0.15,16.91
+ORD-00611,2025-01-20,Customer_070,West,Technology,Phones,236.59,1,0.05,10.1
+ORD-00612,2025-04-21,Customer_093,West,Technology,Phones,437.13,5,0.2,81.14
+ORD-00613,2024-01-20,Customer_026,Central,Office Supplies,Art,82.5,7,0.15,23.14
+ORD-00614,2025-05-11,Customer_006,West,Technology,Phones,1346.05,8,0.15,303.41
+ORD-00615,2024-09-10,Customer_089,Central,Technology,Copiers,3922.18,7,0.2,-89.81
+ORD-00616,2024-12-29,Customer_066,South,Technology,Copiers,1889.08,5,0.3,-163.21
+ORD-00617,2024-01-31,Customer_023,South,Technology,Copiers,2819.94,6,0.1,457.05
+ORD-00618,2025-06-17,Customer_085,South,Technology,Accessories,215.41,3,0.1,55.18
+ORD-00619,2025-07-09,Customer_135,East,Furniture,Tables,1761.0,4,0.3,-182.38
+ORD-00620,2025-03-16,Customer_038,West,Furniture,Tables,735.29,2,0.0,40.65
+ORD-00621,2024-11-22,Customer_028,East,Office Supplies,Art,86.29,5,0.0,23.62
+ORD-00622,2024-07-08,Customer_007,Central,Furniture,Bookcases,1123.39,4,0.15,-25.66
+ORD-00623,2024-03-22,Customer_048,South,Technology,Machines,1841.42,8,0.2,229.94
+ORD-00624,2025-05-18,Customer_004,Central,Office Supplies,Binders,65.79,4,0.0,10.7
+ORD-00625,2025-02-26,Customer_113,South,Furniture,Tables,1422.13,2,0.0,338.65
+ORD-00626,2025-12-05,Customer_098,Central,Office Supplies,Art,281.71,7,0.1,67.01
+ORD-00627,2025-02-07,Customer_011,East,Technology,Phones,3206.02,8,0.1,683.21
+ORD-00628,2025-06-15,Customer_013,East,Technology,Machines,1255.76,1,0.15,80.02
+ORD-00629,2024-10-25,Customer_076,West,Office Supplies,Art,200.55,5,0.1,11.02
+ORD-00630,2025-12-07,Customer_029,East,Technology,Accessories,701.88,8,0.0,152.16
+ORD-00631,2025-08-22,Customer_117,East,Technology,Accessories,408.28,6,0.1,-11.24
+ORD-00632,2025-04-10,Customer_024,West,Furniture,Bookcases,502.45,3,0.2,55.26
+ORD-00633,2025-12-24,Customer_131,East,Office Supplies,Storage,196.26,7,0.2,40.69
+ORD-00634,2025-01-22,Customer_039,East,Technology,Machines,460.19,3,0.05,70.02
+ORD-00635,2024-05-28,Customer_115,Central,Furniture,Chairs,940.98,5,0.2,113.47
+ORD-00636,2025-10-03,Customer_065,West,Furniture,Chairs,1649.84,4,0.0,242.14
+ORD-00637,2025-04-14,Customer_061,East,Office Supplies,Art,24.26,1,0.15,6.12
+ORD-00638,2025-08-25,Customer_002,East,Technology,Machines,5881.87,8,0.0,1060.88
+ORD-00639,2025-07-14,Customer_015,Central,Office Supplies,Labels,65.83,4,0.0,6.28
+ORD-00640,2024-02-07,Customer_013,West,Furniture,Chairs,1552.25,5,0.05,339.35
+ORD-00641,2025-03-02,Customer_093,West,Furniture,Tables,1739.42,3,0.1,260.57
+ORD-00642,2024-04-05,Customer_110,West,Office Supplies,Storage,497.91,7,0.3,-22.26
+ORD-00643,2024-10-26,Customer_135,East,Office Supplies,Binders,63.05,5,0.05,11.39
+ORD-00644,2025-12-13,Customer_074,South,Furniture,Chairs,216.8,2,0.1,30.83
+ORD-00645,2025-09-15,Customer_128,South,Office Supplies,Storage,830.8,6,0.0,186.34
+ORD-00646,2025-05-19,Customer_120,West,Furniture,Tables,2690.79,4,0.0,-12.21
+ORD-00647,2024-07-31,Customer_055,West,Technology,Machines,3874.05,6,0.05,583.53
+ORD-00648,2025-10-17,Customer_141,Central,Furniture,Bookcases,340.86,2,0.05,11.11
+ORD-00649,2024-01-07,Customer_085,Central,Furniture,Bookcases,151.75,1,0.3,-14.01
+ORD-00650,2025-11-19,Customer_118,Central,Office Supplies,Art,109.27,3,0.1,5.64
+ORD-00651,2025-04-18,Customer_081,West,Office Supplies,Paper,216.46,5,0.15,44.37
+ORD-00652,2024-08-01,Customer_072,West,Technology,Copiers,8815.4,6,0.0,2564.26
+ORD-00653,2024-12-13,Customer_079,Central,Office Supplies,Labels,149.63,7,0.0,32.7
+ORD-00654,2025-12-27,Customer_078,East,Furniture,Bookcases,1983.71,8,0.0,141.79
+ORD-00655,2025-06-21,Customer_024,South,Office Supplies,Binders,8.77,1,0.3,-0.04
+ORD-00656,2025-06-02,Customer_124,Central,Furniture,Furnishings,410.08,3,0.0,25.44
+ORD-00657,2024-12-01,Customer_118,South,Furniture,Chairs,1152.57,3,0.0,204.43
+ORD-00658,2025-12-31,Customer_023,Central,Technology,Phones,50.43,1,0.2,9.3
+ORD-00659,2025-04-23,Customer_080,East,Furniture,Chairs,1363.07,5,0.0,181.65
+ORD-00660,2024-11-24,Customer_031,Central,Furniture,Tables,1442.79,6,0.3,-18.27
+ORD-00661,2024-06-01,Customer_141,Central,Furniture,Bookcases,238.44,2,0.0,29.27
+ORD-00662,2024-10-04,Customer_087,South,Furniture,Bookcases,950.57,3,0.0,50.77
+ORD-00663,2024-02-21,Customer_023,South,Furniture,Chairs,254.17,1,0.0,19.08
+ORD-00664,2025-02-05,Customer_137,West,Furniture,Furnishings,457.35,5,0.05,85.86
+ORD-00665,2025-04-21,Customer_120,South,Technology,Accessories,191.85,8,0.0,26.22
+ORD-00666,2024-08-25,Customer_085,Central,Furniture,Tables,3760.36,5,0.05,226.08
+ORD-00667,2025-04-09,Customer_044,Central,Office Supplies,Paper,16.33,2,0.05,2.71
+ORD-00668,2024-12-22,Customer_028,Central,Technology,Accessories,467.3,7,0.3,51.07
+ORD-00669,2025-07-23,Customer_062,East,Technology,Phones,4654.07,8,0.1,661.63
+ORD-00670,2025-07-15,Customer_111,South,Furniture,Furnishings,382.41,6,0.0,78.08
+ORD-00671,2025-08-03,Customer_147,South,Office Supplies,Labels,43.12,3,0.2,7.37
+ORD-00672,2024-04-27,Customer_079,South,Technology,Machines,777.74,2,0.3,22.22
+ORD-00673,2024-03-12,Customer_016,West,Technology,Phones,3772.39,7,0.05,493.39
+ORD-00674,2024-08-10,Customer_100,South,Furniture,Chairs,972.32,3,0.1,82.04
+ORD-00675,2024-07-19,Customer_089,West,Furniture,Bookcases,894.99,5,0.1,125.6
+ORD-00676,2025-08-19,Customer_141,West,Furniture,Furnishings,643.35,5,0.0,45.53
+ORD-00677,2024-01-01,Customer_111,South,Technology,Copiers,1158.51,5,0.3,-110.81
+ORD-00678,2025-10-02,Customer_045,South,Office Supplies,Art,131.4,7,0.15,6.68
+ORD-00679,2024-05-22,Customer_074,East,Furniture,Furnishings,537.88,6,0.3,-10.67
+ORD-00680,2024-05-17,Customer_112,East,Furniture,Chairs,767.77,3,0.2,119.36
+ORD-00681,2024-03-27,Customer_131,South,Furniture,Furnishings,776.01,7,0.15,-29.92
+ORD-00682,2025-07-19,Customer_148,South,Office Supplies,Art,53.19,3,0.1,9.91
+ORD-00683,2024-08-30,Customer_146,South,Technology,Copiers,4967.29,6,0.0,1457.75
+ORD-00684,2025-12-22,Customer_135,Central,Office Supplies,Paper,73.83,2,0.0,19.13
+ORD-00685,2025-04-21,Customer_020,Central,Technology,Phones,894.57,2,0.0,126.79
+ORD-00686,2025-09-19,Customer_121,Central,Furniture,Bookcases,270.06,1,0.1,16.53
+ORD-00687,2025-03-07,Customer_078,Central,Office Supplies,Storage,66.37,1,0.2,16.38
+ORD-00688,2024-03-03,Customer_007,Central,Technology,Machines,727.52,1,0.2,165.23
+ORD-00689,2025-05-11,Customer_072,Central,Furniture,Tables,2443.23,5,0.05,-43.34
+ORD-00690,2024-09-20,Customer_045,Central,Furniture,Chairs,728.19,3,0.2,17.47
+ORD-00691,2025-12-18,Customer_038,East,Furniture,Furnishings,33.55,1,0.05,7.98
+ORD-00692,2025-05-22,Customer_054,Central,Office Supplies,Art,90.77,8,0.2,14.64
+ORD-00693,2024-02-25,Customer_103,South,Technology,Copiers,2793.1,2,0.0,140.44
+ORD-00694,2024-11-04,Customer_136,South,Office Supplies,Labels,46.46,7,0.1,3.89
+ORD-00695,2024-01-13,Customer_011,West,Office Supplies,Art,106.87,6,0.15,20.56
+ORD-00696,2025-06-28,Customer_070,Central,Technology,Copiers,10279.83,7,0.15,2291.5
+ORD-00697,2024-10-03,Customer_062,East,Office Supplies,Paper,119.98,7,0.1,28.43
+ORD-00698,2025-06-16,Customer_018,West,Office Supplies,Binders,22.25,1,0.2,-0.61
+ORD-00699,2025-02-25,Customer_065,East,Furniture,Chairs,2001.81,6,0.0,355.47
+ORD-00700,2024-02-04,Customer_031,West,Furniture,Chairs,343.56,4,0.15,33.99
+ORD-00701,2025-09-11,Customer_065,Central,Furniture,Furnishings,305.69,3,0.0,51.57
+ORD-00702,2025-04-23,Customer_083,Central,Technology,Phones,1864.44,5,0.3,43.06
+ORD-00703,2024-06-14,Customer_016,Central,Furniture,Bookcases,2546.18,7,0.1,63.14
+ORD-00704,2024-09-28,Customer_126,West,Furniture,Furnishings,67.03,4,0.15,1.7
+ORD-00705,2024-05-27,Customer_027,West,Technology,Machines,730.33,2,0.1,131.18
+ORD-00706,2024-03-15,Customer_001,West,Furniture,Bookcases,363.79,1,0.1,-11.04
+ORD-00707,2025-11-11,Customer_132,South,Office Supplies,Storage,273.39,6,0.1,48.5
+ORD-00708,2025-05-04,Customer_099,South,Office Supplies,Art,72.54,2,0.15,4.01
+ORD-00709,2024-05-04,Customer_024,Central,Technology,Copiers,3150.79,5,0.1,-58.11
+ORD-00710,2025-07-01,Customer_142,West,Office Supplies,Paper,205.06,5,0.2,6.34
+ORD-00711,2025-01-28,Customer_092,South,Technology,Accessories,415.84,7,0.0,78.67
+ORD-00712,2024-03-27,Customer_062,South,Technology,Machines,3388.36,3,0.0,196.28
+ORD-00713,2025-02-02,Customer_015,Central,Furniture,Bookcases,2278.91,8,0.0,-65.83
+ORD-00714,2024-02-13,Customer_138,East,Office Supplies,Paper,106.51,8,0.2,24.61
+ORD-00715,2025-08-16,Customer_121,West,Furniture,Chairs,252.84,3,0.1,30.63
+ORD-00716,2024-09-05,Customer_025,South,Technology,Accessories,9.95,1,0.05,2.28
+ORD-00717,2025-09-17,Customer_057,West,Furniture,Chairs,765.17,2,0.0,83.51
+ORD-00718,2024-07-26,Customer_148,East,Office Supplies,Storage,1367.95,7,0.05,80.35
+ORD-00719,2024-11-25,Customer_037,South,Furniture,Chairs,1796.65,6,0.0,-6.78
+ORD-00720,2024-06-21,Customer_011,East,Technology,Copiers,8504.98,8,0.0,2361.86
+ORD-00721,2024-04-12,Customer_002,East,Technology,Machines,1069.85,1,0.1,-11.54
+ORD-00722,2024-04-01,Customer_037,Central,Technology,Copiers,5355.31,8,0.2,-171.01
+ORD-00723,2025-06-19,Customer_047,South,Office Supplies,Art,36.32,3,0.15,7.08
+ORD-00724,2025-09-18,Customer_031,West,Furniture,Bookcases,186.64,1,0.15,-4.07
+ORD-00725,2025-09-25,Customer_054,Central,Office Supplies,Labels,76.57,8,0.3,9.41
+ORD-00726,2024-02-24,Customer_012,West,Furniture,Chairs,2698.18,8,0.1,-59.64
+ORD-00727,2025-10-22,Customer_117,West,Office Supplies,Storage,305.2,5,0.05,63.34
+ORD-00728,2024-04-16,Customer_125,West,Technology,Phones,2233.19,3,0.0,526.25
+ORD-00729,2024-03-13,Customer_084,East,Furniture,Furnishings,502.09,6,0.1,-7.72
+ORD-00730,2024-04-22,Customer_057,West,Office Supplies,Binders,56.12,7,0.3,-0.28
+ORD-00731,2025-04-27,Customer_117,East,Technology,Machines,1232.53,7,0.0,79.93
+ORD-00732,2025-01-31,Customer_070,East,Office Supplies,Binders,124.12,4,0.2,9.63
+ORD-00733,2024-12-09,Customer_120,South,Furniture,Chairs,319.31,1,0.05,-5.28
+ORD-00734,2025-03-04,Customer_044,East,Furniture,Bookcases,699.28,5,0.15,-31.79
+ORD-00735,2024-03-29,Customer_119,Central,Office Supplies,Labels,45.06,4,0.15,5.84
+ORD-00736,2024-01-15,Customer_149,East,Technology,Machines,4522.6,4,0.0,444.07
+ORD-00737,2025-08-28,Customer_130,West,Furniture,Chairs,234.58,1,0.0,60.38
+ORD-00738,2025-03-11,Customer_022,West,Technology,Machines,1387.76,2,0.1,157.63
+ORD-00739,2025-12-10,Customer_024,West,Technology,Machines,4075.24,3,0.05,290.31
+ORD-00740,2025-05-06,Customer_150,West,Technology,Copiers,2335.06,8,0.3,154.38
+ORD-00741,2025-04-10,Customer_095,South,Office Supplies,Binders,493.07,7,0.0,136.56
+ORD-00742,2025-12-21,Customer_086,West,Technology,Phones,1254.03,2,0.1,292.23
+ORD-00743,2024-10-30,Customer_086,West,Office Supplies,Storage,501.32,4,0.3,70.39
+ORD-00744,2025-06-11,Customer_011,Central,Technology,Copiers,2907.29,2,0.1,217.11
+ORD-00745,2025-01-10,Customer_062,West,Furniture,Chairs,1149.92,4,0.0,292.51
+ORD-00746,2025-10-26,Customer_058,Central,Office Supplies,Labels,61.7,4,0.3,9.78
+ORD-00747,2024-12-27,Customer_089,South,Office Supplies,Labels,88.23,5,0.0,5.21
+ORD-00748,2025-05-12,Customer_017,East,Technology,Phones,1835.65,5,0.1,277.71
+ORD-00749,2025-04-13,Customer_020,West,Furniture,Chairs,639.97,3,0.05,147.18
+ORD-00750,2024-06-17,Customer_134,West,Office Supplies,Paper,346.72,8,0.0,104.88
+ORD-00751,2024-10-27,Customer_006,Central,Office Supplies,Labels,178.06,8,0.05,26.45
+ORD-00752,2024-07-12,Customer_086,South,Furniture,Chairs,1127.18,4,0.3,156.94
+ORD-00753,2025-08-15,Customer_034,Central,Office Supplies,Storage,930.56,8,0.1,89.54
+ORD-00754,2024-06-24,Customer_038,Central,Office Supplies,Binders,142.81,5,0.3,26.94
+ORD-00755,2024-10-18,Customer_047,East,Office Supplies,Binders,122.44,3,0.2,15.99
+ORD-00756,2025-12-26,Customer_148,East,Technology,Accessories,71.47,2,0.0,21.31
+ORD-00757,2025-03-27,Customer_089,East,Office Supplies,Storage,46.69,1,0.2,3.04
+ORD-00758,2025-01-16,Customer_104,South,Office Supplies,Labels,122.18,5,0.0,38.62
+ORD-00759,2024-05-28,Customer_122,Central,Office Supplies,Storage,248.03,6,0.2,45.05
+ORD-00760,2025-08-10,Customer_123,West,Technology,Accessories,1106.01,8,0.05,209.31
+ORD-00761,2024-05-22,Customer_115,Central,Technology,Phones,1713.49,7,0.15,342.29
+ORD-00762,2024-04-04,Customer_072,East,Office Supplies,Paper,130.72,4,0.15,19.01
+ORD-00763,2024-01-24,Customer_126,Central,Furniture,Furnishings,178.14,2,0.15,4.6
+ORD-00764,2025-09-09,Customer_110,Central,Technology,Phones,3954.15,6,0.1,37.1
+ORD-00765,2025-01-30,Customer_144,West,Office Supplies,Paper,117.74,6,0.05,37.18
+ORD-00766,2024-08-08,Customer_042,South,Technology,Machines,5576.88,7,0.3,154.77
+ORD-00767,2025-02-28,Customer_135,Central,Furniture,Chairs,599.16,5,0.1,132.72
+ORD-00768,2024-03-08,Customer_107,East,Technology,Machines,1253.43,7,0.2,256.1
+ORD-00769,2025-07-23,Customer_098,Central,Office Supplies,Labels,58.11,3,0.0,5.57
+ORD-00770,2025-07-21,Customer_127,South,Office Supplies,Paper,175.89,5,0.3,19.45
+ORD-00771,2024-08-17,Customer_121,West,Furniture,Chairs,547.96,5,0.2,76.86
+ORD-00772,2025-10-31,Customer_008,West,Technology,Copiers,5365.18,8,0.2,662.26
+ORD-00773,2024-10-10,Customer_112,Central,Office Supplies,Paper,193.49,6,0.15,25.47
+ORD-00774,2025-10-05,Customer_148,West,Technology,Machines,2781.53,2,0.05,379.01
+ORD-00775,2024-09-22,Customer_042,West,Furniture,Chairs,858.05,8,0.2,-59.51
+ORD-00776,2024-10-06,Customer_136,West,Office Supplies,Art,197.42,6,0.0,25.06
+ORD-00777,2025-06-10,Customer_081,Central,Furniture,Tables,1826.97,3,0.15,7.82
+ORD-00778,2024-10-04,Customer_036,Central,Technology,Copiers,1294.13,6,0.3,-80.09
+ORD-00779,2025-01-16,Customer_129,East,Office Supplies,Art,56.98,3,0.0,6.0
+ORD-00780,2024-07-11,Customer_005,South,Technology,Phones,737.67,2,0.0,181.21
+ORD-00781,2024-12-22,Customer_088,East,Office Supplies,Storage,324.14,8,0.15,46.82
+ORD-00782,2025-12-27,Customer_037,East,Office Supplies,Paper,91.89,2,0.0,7.22
+ORD-00783,2024-11-10,Customer_029,West,Furniture,Tables,398.83,2,0.1,52.74
+ORD-00784,2024-01-20,Customer_132,West,Office Supplies,Art,10.0,2,0.0,2.78
+ORD-00785,2025-04-25,Customer_025,West,Furniture,Bookcases,354.44,5,0.2,-37.9
+ORD-00786,2025-09-08,Customer_072,Central,Furniture,Tables,1584.78,6,0.0,-20.23
+ORD-00787,2024-12-26,Customer_004,East,Furniture,Tables,1027.66,2,0.0,211.57
+ORD-00788,2024-07-15,Customer_055,South,Office Supplies,Binders,58.02,1,0.2,-0.02
+ORD-00789,2025-01-10,Customer_098,South,Technology,Accessories,167.25,2,0.0,41.88
+ORD-00790,2024-08-07,Customer_134,East,Technology,Accessories,468.62,6,0.0,65.5
+ORD-00791,2025-05-22,Customer_030,South,Office Supplies,Storage,145.93,1,0.0,20.2
+ORD-00792,2024-10-17,Customer_075,South,Office Supplies,Labels,151.46,8,0.0,31.23
+ORD-00793,2024-07-12,Customer_126,West,Furniture,Furnishings,848.83,6,0.0,-30.7
+ORD-00794,2025-02-09,Customer_103,West,Office Supplies,Labels,34.29,2,0.0,2.85
+ORD-00795,2024-06-21,Customer_104,West,Furniture,Bookcases,2936.04,6,0.0,406.61
+ORD-00796,2024-08-26,Customer_103,Central,Office Supplies,Art,56.32,5,0.3,9.68
+ORD-00797,2025-05-02,Customer_028,West,Technology,Machines,7412.66,5,0.0,1707.88
+ORD-00798,2024-09-13,Customer_014,West,Office Supplies,Art,41.55,3,0.0,2.9
+ORD-00799,2025-05-25,Customer_040,Central,Technology,Phones,4637.04,7,0.15,701.4
+ORD-00800,2025-09-28,Customer_076,South,Technology,Phones,3486.15,8,0.3,121.34
+ORD-00801,2025-05-17,Customer_111,West,Technology,Copiers,731.52,1,0.3,-69.88
+ORD-00802,2025-01-27,Customer_046,Central,Office Supplies,Storage,1551.06,8,0.1,24.5
+ORD-00803,2025-12-24,Customer_029,South,Furniture,Furnishings,281.18,5,0.2,1.89
+ORD-00804,2025-11-06,Customer_068,South,Technology,Machines,1954.0,3,0.15,-69.91
+ORD-00805,2025-08-28,Customer_012,East,Office Supplies,Labels,83.41,5,0.05,3.41
+ORD-00806,2025-01-10,Customer_089,Central,Office Supplies,Labels,14.14,6,0.1,0.48
+ORD-00807,2025-02-25,Customer_022,West,Office Supplies,Paper,165.47,4,0.0,38.79
+ORD-00808,2024-11-08,Customer_109,South,Furniture,Bookcases,858.03,6,0.0,84.32
+ORD-00809,2024-09-30,Customer_083,West,Furniture,Furnishings,498.52,6,0.1,47.91
+ORD-00810,2025-05-15,Customer_094,South,Furniture,Tables,2292.33,6,0.0,331.12
+ORD-00811,2024-07-25,Customer_077,South,Office Supplies,Paper,194.64,4,0.05,19.86
+ORD-00812,2024-08-19,Customer_018,South,Technology,Phones,1004.88,2,0.15,48.79
+ORD-00813,2025-03-13,Customer_111,Central,Furniture,Bookcases,1751.55,5,0.15,260.52
+ORD-00814,2024-07-23,Customer_047,West,Office Supplies,Art,94.78,8,0.2,18.86
+ORD-00815,2025-10-04,Customer_120,Central,Technology,Accessories,343.09,4,0.2,75.01
+ORD-00816,2025-10-15,Customer_119,East,Technology,Machines,1197.22,1,0.15,9.21
+ORD-00817,2024-09-03,Customer_017,East,Furniture,Bookcases,2879.27,7,0.05,577.45
+ORD-00818,2025-02-26,Customer_104,East,Office Supplies,Storage,667.28,5,0.2,100.34
+ORD-00819,2024-04-26,Customer_112,South,Furniture,Tables,637.24,5,0.1,45.0
+ORD-00820,2025-10-24,Customer_072,East,Furniture,Tables,732.9,3,0.0,27.5
+ORD-00821,2025-10-21,Customer_081,Central,Furniture,Furnishings,83.66,1,0.3,10.37
+ORD-00822,2024-03-06,Customer_036,East,Office Supplies,Storage,311.12,2,0.1,89.59
+ORD-00823,2024-04-24,Customer_061,West,Technology,Phones,2008.12,5,0.1,462.61
+ORD-00824,2024-11-16,Customer_028,East,Office Supplies,Labels,68.24,4,0.1,4.8
+ORD-00825,2024-08-07,Customer_029,Central,Office Supplies,Art,19.97,1,0.1,3.3
+ORD-00826,2025-07-12,Customer_093,South,Office Supplies,Art,122.81,5,0.3,26.54
+ORD-00827,2025-01-11,Customer_014,East,Office Supplies,Paper,28.35,1,0.3,4.45
+ORD-00828,2024-09-16,Customer_137,East,Technology,Machines,2238.5,6,0.3,225.14
+ORD-00829,2025-03-29,Customer_061,Central,Office Supplies,Paper,366.01,7,0.05,41.27
+ORD-00830,2024-08-03,Customer_021,South,Furniture,Furnishings,482.11,7,0.3,-65.01
+ORD-00831,2025-04-27,Customer_026,East,Technology,Machines,6706.06,6,0.2,380.3
+ORD-00832,2025-12-16,Customer_141,Central,Office Supplies,Labels,20.98,7,0.15,4.33
+ORD-00833,2025-04-09,Customer_035,West,Technology,Phones,1497.27,3,0.2,94.36
+ORD-00834,2025-02-14,Customer_133,East,Furniture,Bookcases,409.8,2,0.0,3.01
+ORD-00835,2025-08-31,Customer_035,Central,Technology,Machines,6532.38,6,0.1,708.83
+ORD-00836,2024-06-26,Customer_047,South,Technology,Copiers,5876.89,4,0.0,730.78
+ORD-00837,2025-01-21,Customer_059,West,Technology,Accessories,9.83,1,0.15,1.39
+ORD-00838,2025-04-18,Customer_110,Central,Furniture,Bookcases,1114.63,3,0.0,89.52
+ORD-00839,2024-06-01,Customer_112,South,Furniture,Bookcases,286.31,2,0.0,50.27
+ORD-00840,2025-11-20,Customer_069,Central,Office Supplies,Paper,69.39,4,0.0,22.47
+ORD-00841,2025-05-21,Customer_073,East,Office Supplies,Binders,125.05,4,0.15,6.52
+ORD-00842,2025-03-04,Customer_061,South,Furniture,Furnishings,114.9,1,0.05,27.04
+ORD-00843,2024-09-11,Customer_035,Central,Office Supplies,Labels,141.91,8,0.0,6.12
+ORD-00844,2025-12-10,Customer_019,West,Office Supplies,Binders,326.0,7,0.2,48.63
+ORD-00845,2025-07-24,Customer_012,West,Furniture,Chairs,731.37,4,0.1,144.42
+ORD-00846,2024-09-16,Customer_144,West,Technology,Machines,2931.66,7,0.2,120.99
+ORD-00847,2025-08-17,Customer_034,West,Furniture,Bookcases,1087.12,8,0.05,223.8
+ORD-00848,2024-11-20,Customer_033,South,Technology,Machines,567.18,2,0.05,-2.41
+ORD-00849,2024-10-14,Customer_068,Central,Technology,Copiers,7971.88,5,0.05,1326.36
+ORD-00850,2025-03-22,Customer_143,South,Furniture,Bookcases,2166.38,8,0.3,303.33
+ORD-00851,2024-02-24,Customer_042,South,Furniture,Tables,487.69,3,0.0,49.29
+ORD-00852,2025-03-22,Customer_118,South,Furniture,Furnishings,75.41,6,0.2,4.39
+ORD-00853,2024-04-25,Customer_047,East,Technology,Accessories,58.54,2,0.0,15.25
+ORD-00854,2025-06-04,Customer_002,East,Office Supplies,Labels,76.47,4,0.15,21.94
+ORD-00855,2025-03-02,Customer_032,South,Furniture,Tables,1366.55,2,0.05,-67.93
+ORD-00856,2025-01-17,Customer_123,South,Technology,Phones,2038.09,3,0.0,49.56
+ORD-00857,2025-10-05,Customer_116,Central,Office Supplies,Labels,102.8,6,0.0,24.35
+ORD-00858,2025-08-05,Customer_019,South,Furniture,Tables,3768.45,5,0.05,685.65
+ORD-00859,2024-04-04,Customer_054,East,Office Supplies,Storage,397.83,7,0.0,18.36
+ORD-00860,2025-02-01,Customer_111,Central,Office Supplies,Storage,501.25,3,0.0,64.94
+ORD-00861,2025-12-02,Customer_052,South,Technology,Accessories,97.66,2,0.3,0.51
+ORD-00862,2025-04-01,Customer_095,East,Office Supplies,Art,109.33,7,0.0,29.19
+ORD-00863,2025-03-20,Customer_040,South,Technology,Machines,1242.68,6,0.1,208.69
+ORD-00864,2025-06-23,Customer_123,Central,Technology,Phones,1925.84,7,0.0,524.14
+ORD-00865,2024-06-01,Customer_142,West,Furniture,Bookcases,2871.88,7,0.05,324.7
+ORD-00866,2024-02-16,Customer_146,Central,Technology,Phones,3065.18,7,0.0,427.28
+ORD-00867,2024-12-29,Customer_119,East,Office Supplies,Labels,3.88,1,0.0,1.02
+ORD-00868,2024-07-05,Customer_117,South,Office Supplies,Paper,45.51,5,0.05,9.04
+ORD-00869,2025-09-30,Customer_067,West,Office Supplies,Storage,726.54,3,0.0,69.4
+ORD-00870,2025-03-20,Customer_123,South,Technology,Phones,128.65,2,0.0,6.63
+ORD-00871,2025-12-09,Customer_093,South,Office Supplies,Labels,79.46,5,0.15,18.39
+ORD-00872,2024-11-05,Customer_049,West,Furniture,Tables,901.56,4,0.0,184.63
+ORD-00873,2024-08-02,Customer_138,East,Office Supplies,Binders,261.56,7,0.3,32.12
+ORD-00874,2024-03-29,Customer_040,South,Office Supplies,Art,69.75,7,0.0,5.23
+ORD-00875,2025-05-11,Customer_101,West,Office Supplies,Paper,209.16,4,0.0,26.87
+ORD-00876,2024-12-07,Customer_149,Central,Furniture,Chairs,1973.49,7,0.1,354.41
+ORD-00877,2024-02-07,Customer_136,West,Office Supplies,Art,206.77,8,0.0,52.58
+ORD-00878,2025-03-08,Customer_122,West,Technology,Copiers,4251.49,5,0.2,234.43
+ORD-00879,2025-05-21,Customer_050,South,Technology,Copiers,6228.16,7,0.0,301.44
+ORD-00880,2024-12-18,Customer_120,East,Office Supplies,Binders,217.16,6,0.15,52.89
+ORD-00881,2024-10-27,Customer_042,East,Technology,Machines,6063.64,6,0.3,222.52
+ORD-00882,2024-10-16,Customer_126,West,Technology,Phones,1660.87,3,0.0,99.4
+ORD-00883,2025-03-01,Customer_067,Central,Office Supplies,Storage,70.16,1,0.0,10.36
+ORD-00884,2025-11-24,Customer_111,West,Furniture,Tables,536.06,1,0.3,-67.49
+ORD-00885,2025-09-24,Customer_091,West,Furniture,Chairs,2188.29,8,0.05,526.5
+ORD-00886,2025-07-24,Customer_113,South,Office Supplies,Binders,110.17,2,0.2,-1.64
+ORD-00887,2024-04-23,Customer_031,East,Furniture,Chairs,327.03,1,0.15,-19.91
+ORD-00888,2025-01-05,Customer_040,Central,Furniture,Bookcases,2396.87,8,0.2,362.28
+ORD-00889,2024-12-08,Customer_002,East,Furniture,Chairs,2836.66,8,0.1,441.85
+ORD-00890,2025-04-30,Customer_107,Central,Office Supplies,Storage,253.99,2,0.05,34.09
+ORD-00891,2025-10-06,Customer_110,South,Technology,Accessories,166.98,7,0.3,-6.1
+ORD-00892,2025-02-23,Customer_003,West,Office Supplies,Labels,121.66,6,0.0,21.02
+ORD-00893,2024-03-27,Customer_010,East,Office Supplies,Storage,295.35,3,0.1,6.92
+ORD-00894,2025-08-11,Customer_089,West,Furniture,Bookcases,1001.21,5,0.2,112.95
+ORD-00895,2024-10-13,Customer_140,South,Technology,Accessories,822.08,8,0.2,-6.95
+ORD-00896,2025-12-15,Customer_086,South,Office Supplies,Art,197.22,5,0.0,10.08
+ORD-00897,2024-05-09,Customer_041,West,Technology,Copiers,2136.31,5,0.15,106.2
+ORD-00898,2024-01-29,Customer_130,West,Technology,Copiers,2192.84,5,0.2,124.61
+ORD-00899,2024-03-02,Customer_032,South,Office Supplies,Storage,974.06,6,0.0,52.91
+ORD-00900,2024-11-01,Customer_149,East,Technology,Phones,1106.92,4,0.3,131.42
+ORD-00901,2024-12-24,Customer_064,West,Office Supplies,Storage,412.14,3,0.2,34.33
+ORD-00902,2024-12-01,Customer_109,South,Technology,Accessories,807.46,6,0.1,-4.52
+ORD-00903,2024-03-24,Customer_020,Central,Furniture,Chairs,640.46,3,0.1,-6.77
+ORD-00904,2025-11-24,Customer_128,South,Technology,Machines,4525.32,7,0.3,-117.17
+ORD-00905,2025-03-26,Customer_130,East,Technology,Machines,5509.58,7,0.3,-309.35
+ORD-00906,2025-05-11,Customer_122,West,Technology,Machines,449.82,2,0.2,-2.79
+ORD-00907,2024-06-09,Customer_029,West,Technology,Copiers,2840.36,2,0.15,577.15
+ORD-00908,2025-01-13,Customer_096,Central,Technology,Copiers,649.4,3,0.0,72.37
+ORD-00909,2024-10-28,Customer_013,Central,Office Supplies,Paper,101.88,3,0.3,11.4
+ORD-00910,2024-10-17,Customer_090,West,Furniture,Tables,6071.34,8,0.0,-20.05
+ORD-00911,2024-02-15,Customer_122,East,Office Supplies,Art,227.5,8,0.05,58.45
+ORD-00912,2024-05-21,Customer_084,West,Technology,Machines,9330.8,8,0.0,2425.11
+ORD-00913,2025-10-01,Customer_114,Central,Technology,Machines,4270.16,7,0.05,618.31
+ORD-00914,2025-10-23,Customer_144,West,Furniture,Tables,2854.4,5,0.15,288.43
+ORD-00915,2024-07-16,Customer_005,West,Technology,Phones,2151.51,4,0.3,81.22
+ORD-00916,2025-11-05,Customer_149,South,Technology,Accessories,607.35,5,0.3,-26.27
+ORD-00917,2024-03-27,Customer_006,Central,Technology,Copiers,731.67,1,0.1,163.6
+ORD-00918,2025-03-23,Customer_030,West,Furniture,Furnishings,72.19,6,0.1,0.16
+ORD-00919,2025-07-08,Customer_079,South,Furniture,Bookcases,461.77,5,0.3,-54.54
+ORD-00920,2025-11-25,Customer_015,Central,Furniture,Chairs,1844.14,6,0.0,-58.73
+ORD-00921,2025-02-03,Customer_031,West,Furniture,Bookcases,748.17,6,0.05,41.26
+ORD-00922,2024-07-26,Customer_082,South,Furniture,Tables,3531.67,7,0.0,144.04
+ORD-00923,2025-07-20,Customer_005,Central,Office Supplies,Paper,177.12,7,0.2,7.11
+ORD-00924,2025-07-21,Customer_115,West,Technology,Phones,690.48,3,0.05,105.63
+ORD-00925,2025-10-13,Customer_044,East,Technology,Accessories,406.57,3,0.05,58.8
+ORD-00926,2025-07-04,Customer_075,East,Office Supplies,Labels,8.67,1,0.3,0.65
+ORD-00927,2024-01-01,Customer_090,East,Furniture,Furnishings,168.92,5,0.3,9.97
+ORD-00928,2025-08-22,Customer_032,East,Technology,Copiers,427.59,2,0.05,4.03
+ORD-00929,2025-07-23,Customer_067,South,Office Supplies,Art,61.97,6,0.2,15.72
+ORD-00930,2024-10-06,Customer_035,West,Furniture,Bookcases,1474.93,8,0.15,8.9
+ORD-00931,2025-09-15,Customer_126,South,Office Supplies,Paper,147.36,3,0.1,25.31
+ORD-00932,2025-07-05,Customer_097,Central,Furniture,Chairs,1787.52,8,0.2,-130.44
+ORD-00933,2025-01-31,Customer_057,West,Furniture,Chairs,756.98,6,0.0,70.68
+ORD-00934,2024-10-14,Customer_060,South,Technology,Copiers,1630.98,5,0.3,179.97
+ORD-00935,2025-01-06,Customer_102,West,Furniture,Bookcases,1127.68,4,0.0,21.23
+ORD-00936,2024-10-11,Customer_145,East,Technology,Machines,1083.74,4,0.2,164.34
+ORD-00937,2024-03-07,Customer_059,Central,Technology,Accessories,388.48,3,0.05,102.0
+ORD-00938,2024-07-15,Customer_117,West,Technology,Phones,3176.18,5,0.2,311.38
+ORD-00939,2025-03-13,Customer_105,Central,Technology,Phones,3736.02,6,0.1,815.58
+ORD-00940,2024-05-04,Customer_072,South,Technology,Machines,635.04,1,0.2,-1.67
+ORD-00941,2025-06-29,Customer_147,West,Office Supplies,Storage,61.61,4,0.05,2.9
+ORD-00942,2024-08-19,Customer_080,West,Technology,Machines,5763.54,4,0.0,284.4
+ORD-00943,2025-10-03,Customer_086,Central,Technology,Phones,395.07,7,0.3,-38.64
+ORD-00944,2024-09-10,Customer_086,East,Furniture,Furnishings,182.16,6,0.3,-23.44
+ORD-00945,2024-03-15,Customer_016,West,Technology,Machines,7954.22,8,0.15,-119.73
+ORD-00946,2025-01-21,Customer_078,South,Office Supplies,Paper,33.63,1,0.3,2.27
+ORD-00947,2024-03-08,Customer_025,South,Furniture,Chairs,1004.24,5,0.3,-30.69
+ORD-00948,2024-08-26,Customer_026,Central,Technology,Phones,2214.94,8,0.3,51.9
+ORD-00949,2025-10-28,Customer_027,West,Technology,Phones,2019.69,6,0.15,10.59
+ORD-00950,2025-09-01,Customer_131,Central,Technology,Phones,1695.7,4,0.15,-24.94
+ORD-00951,2024-12-29,Customer_012,West,Office Supplies,Art,296.46,8,0.0,33.48
+ORD-00952,2024-05-10,Customer_139,East,Office Supplies,Labels,68.54,6,0.05,13.54
+ORD-00953,2024-05-30,Customer_133,East,Office Supplies,Storage,744.72,5,0.05,233.53
+ORD-00954,2024-02-28,Customer_052,West,Furniture,Chairs,944.65,4,0.0,143.74
+ORD-00955,2024-12-15,Customer_149,Central,Furniture,Furnishings,729.43,8,0.15,84.05
+ORD-00956,2025-09-22,Customer_011,South,Office Supplies,Art,33.2,2,0.1,8.89
+ORD-00957,2024-08-12,Customer_124,Central,Furniture,Tables,4492.84,8,0.15,-128.31
+ORD-00958,2025-01-19,Customer_092,West,Furniture,Furnishings,34.0,1,0.05,-1.85
+ORD-00959,2025-07-22,Customer_093,West,Furniture,Tables,1109.28,4,0.2,72.89
+ORD-00960,2024-01-31,Customer_087,East,Furniture,Tables,1298.08,4,0.05,205.29
+ORD-00961,2024-07-01,Customer_036,South,Furniture,Chairs,725.74,5,0.0,-24.46
+ORD-00962,2025-11-01,Customer_096,East,Furniture,Bookcases,2126.38,5,0.1,-6.28
+ORD-00963,2025-06-23,Customer_034,East,Technology,Machines,2659.49,2,0.0,115.23
+ORD-00964,2024-07-15,Customer_063,West,Technology,Machines,5467.69,6,0.15,417.52
+ORD-00965,2025-09-22,Customer_064,West,Technology,Accessories,542.37,5,0.3,-32.78
+ORD-00966,2025-10-06,Customer_121,West,Office Supplies,Binders,549.71,8,0.0,141.93
+ORD-00967,2024-06-20,Customer_046,Central,Technology,Machines,6219.89,6,0.1,750.54
+ORD-00968,2025-12-30,Customer_103,West,Office Supplies,Labels,129.41,8,0.1,11.06
+ORD-00969,2024-07-31,Customer_109,South,Furniture,Tables,1701.44,4,0.1,-16.03
+ORD-00970,2025-08-08,Customer_076,South,Furniture,Bookcases,358.9,2,0.0,66.57
+ORD-00971,2025-06-15,Customer_110,South,Office Supplies,Binders,328.99,8,0.15,57.19
+ORD-00972,2025-04-23,Customer_007,East,Office Supplies,Art,154.08,8,0.05,16.09
+ORD-00973,2025-03-28,Customer_129,West,Furniture,Bookcases,2085.02,6,0.0,100.82
+ORD-00974,2024-10-10,Customer_086,East,Furniture,Chairs,743.27,6,0.0,92.02
+ORD-00975,2025-11-22,Customer_036,Central,Office Supplies,Storage,430.69,5,0.0,108.4
+ORD-00976,2024-01-09,Customer_004,South,Office Supplies,Storage,1311.93,7,0.1,330.03
+ORD-00977,2025-10-31,Customer_054,South,Technology,Accessories,627.44,4,0.0,136.15
+ORD-00978,2024-08-27,Customer_081,East,Technology,Machines,8447.51,8,0.05,1859.08
+ORD-00979,2025-03-15,Customer_096,East,Technology,Machines,2203.14,8,0.3,137.77
+ORD-00980,2025-08-14,Customer_091,Central,Furniture,Bookcases,428.08,1,0.1,71.97
+ORD-00981,2024-08-18,Customer_138,Central,Office Supplies,Art,172.63,7,0.3,29.1
+ORD-00982,2024-11-29,Customer_085,South,Technology,Phones,480.01,1,0.0,22.13
+ORD-00983,2025-01-25,Customer_085,South,Furniture,Furnishings,132.44,7,0.0,13.57
+ORD-00984,2025-10-16,Customer_126,West,Office Supplies,Paper,43.28,3,0.0,12.46
+ORD-00985,2024-07-10,Customer_075,West,Furniture,Chairs,2774.37,7,0.05,11.84
+ORD-00986,2025-04-10,Customer_106,South,Furniture,Bookcases,834.96,3,0.05,167.34
+ORD-00987,2024-06-09,Customer_053,East,Furniture,Tables,3445.97,8,0.2,-307.97
+ORD-00988,2024-07-29,Customer_080,East,Office Supplies,Art,331.53,8,0.0,73.31
+ORD-00989,2025-05-29,Customer_103,East,Technology,Machines,485.62,1,0.0,64.94
+ORD-00990,2025-06-22,Customer_024,Central,Office Supplies,Labels,160.0,8,0.1,28.45
+ORD-00991,2025-10-23,Customer_045,South,Office Supplies,Storage,808.08,5,0.1,152.65
+ORD-00992,2024-09-12,Customer_101,West,Furniture,Furnishings,177.83,3,0.2,10.77
+ORD-00993,2024-09-02,Customer_056,South,Furniture,Bookcases,1798.0,5,0.2,296.47
+ORD-00994,2025-02-25,Customer_084,South,Technology,Phones,1115.15,2,0.3,-81.89
+ORD-00995,2025-04-06,Customer_119,South,Furniture,Bookcases,143.25,1,0.1,-9.6
+ORD-00996,2024-12-17,Customer_030,East,Technology,Machines,9086.58,7,0.0,29.27
+ORD-00997,2024-11-30,Customer_063,South,Technology,Machines,1557.33,2,0.0,256.23
+ORD-00998,2024-05-23,Customer_026,East,Office Supplies,Storage,446.81,3,0.3,-26.62
+ORD-00999,2024-10-28,Customer_113,Central,Furniture,Furnishings,26.87,1,0.2,-0.75
+ORD-01000,2024-07-01,Customer_134,West,Furniture,Chairs,1477.06,4,0.1,197.96
