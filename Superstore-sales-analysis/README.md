@@ -4,7 +4,7 @@ Sales analysis of the Superstore dataset using Excel. SQL, Python and Power BI v
 
 ## Excel Dashboard
 
-![Excel Dashboard](images/excel_dashboard.png)
+![Excel Dashboard](C:\Users\Dell\OneDrive\Documents\GitHub\data-analyst-portfolio\Superstore-sales-analysis\images)
 
 ## What I Did in Excel
 
