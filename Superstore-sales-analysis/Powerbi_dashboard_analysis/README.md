@@ -2,8 +2,8 @@
 
 Interactive two-page Power BI dashboard analysing Superstore sales and profit (2016–2019).
 
-![Overview](Screenshots/overview.png)
-![Detailed Analysis](Screenshots/detailed-analysis.png)
+![Overview](Screenshots/pbi superstore.png)
+![Detailed Analysis](Screenshots/super_pbi2.png)
 
 ## Pages
 - **Overview:** KPI cards (Total Sales, Profit, Quantity, Profit Margin, Avg Order Value), sales trend by year, and sales/profit by segment, region, category and sub-category.
